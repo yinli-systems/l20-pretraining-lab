@@ -1,0 +1,564 @@
+{
+  "plan_sha256": "a69eb4a9554ff3c0d9c9b2b9b1e0d5bc1342a5f3df9036b6f29553e644825be5",
+  "created_unix": 1789168425.9778812,
+  "jobs": {
+    "pythia_1b": {
+      "status": "complete",
+      "started_unix": 1789159635.2251637,
+      "model_file_sha256": {
+        "config.json": "302d6702a29de1039066e41404877fb8c53b7ddc82e88f9aba277f230086cfe0",
+        "model.safetensors": "7e6dff44849e036a73296368e663bd9420009977f03a8d4d747b234264f37107",
+        "special_tokens_map.json": "6f50ab5a5a509a1c309d6171f339b196a900dc9c99ad0408ff23bb615fdae7ad",
+        "tokenizer.json": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+        "tokenizer_config.json": "70e38394e494931c6f773ba41e19460dd4436526b852207367f04341b4066d3f"
+      },
+      "completed_unix": 1789159824.2933424,
+      "result_sha256": "8afa2688f5d821ce908969c43bd536d97156abac07794e1ed32706ad7fadda32",
+      "summary_sha256": "21f7fbc02bc24cddb6deae3f62121cbafb0e39a24a9f5b1039d75867e54ccbed",
+      "seven_task_macro": {
+        "ours": 0.5126013059066035,
+        "baseline": 0.4810419498375301,
+        "ours_minus_baseline_pp": 3.1559356069073408,
+        "paired_95_ci_pp": [
+          2.3022545999009774,
+          4.020053702814538
+        ]
+      },
+      "regenerable_downloads_removed": [
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/pythia_1b/config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/pythia_1b/model.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/pythia_1b/special_tokens_map.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/pythia_1b/tokenizer.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/pythia_1b/tokenizer_config.json"
+      ]
+    },
+    "dd_dclm_baseline_qc_20p_10000": {
+      "status": "complete",
+      "started_unix": 1789159828.2226584,
+      "model_file_sha256": {
+        "config.json": "841079c8b24bf3656156550e13b2ff8c2cec285ad565e0acf8981ef5876611d7",
+        "generation_config.json": "577d92aebd967ad8edcb7ca9a9e951cbab9b8fff7ff2e9dc8593d895d86ac8b9",
+        "model-00001-of-00002.safetensors": "5f6d75623317dafa9fbbf307efe38ab7e66d4b5d7305f18b537410e3eac482ca",
+        "model-00002-of-00002.safetensors": "1e84d9b2315f3cdd62001ee0a7cb071e34ab6dc7093622322a555d215a1edb5a",
+        "model.safetensors.index.json": "dd9920d8f44b7633b7d455c03b86455f4199d35a9d96f6fb7f702893442f6519",
+        "special_tokens_map.json": "a6188c1e366f8ed715e60ff39c46a8c500fc33508e2affeb23e8c547c5853193",
+        "tokenizer.json": "30d71356c5ba154006df5bbb4a0583fc434525ceeb2f27a7d8a237ce5db26dc6",
+        "tokenizer_config.json": "a178447e5b7165a9e1ad9c133cad418e948bf53467d03ef41753e179e57c18f6"
+      },
+      "completed_unix": 1789161735.581412,
+      "result_sha256": "fff72a35d3897a8150d5aeb82e7273b7515b4031e50143aba55ae1c78d277cc0",
+      "summary_sha256": "60424163d13f78826323432f1f0073af739199990949cd08fdb3a84792479298",
+      "seven_task_macro": {
+        "ours": 0.5126013059066035,
+        "baseline": 0.4984364414222595,
+        "ours_minus_baseline_pp": 1.4164864484344066,
+        "paired_95_ci_pp": [
+          0.5600084736456981,
+          2.282061643726884
+        ]
+      },
+      "regenerable_downloads_removed": [
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_10000/config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_10000/generation_config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_10000/model-00001-of-00002.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_10000/model-00002-of-00002.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_10000/model.safetensors.index.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_10000/special_tokens_map.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_10000/tokenizer.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_10000/tokenizer_config.json"
+      ]
+    },
+    "dd_dclm_baseline_qc_20p_12500": {
+      "status": "complete",
+      "started_unix": 1789161744.655304,
+      "model_file_sha256": {
+        "config.json": "841079c8b24bf3656156550e13b2ff8c2cec285ad565e0acf8981ef5876611d7",
+        "generation_config.json": "577d92aebd967ad8edcb7ca9a9e951cbab9b8fff7ff2e9dc8593d895d86ac8b9",
+        "model-00001-of-00002.safetensors": "5867162998c426f2238d500fba80766c2c27d3f2ad7784534229df5bea5ec4c6",
+        "model-00002-of-00002.safetensors": "8c2afc98cd9b4f3437c2e25aaba0c62a0c9c732e4db851094aa246cd851afe16",
+        "model.safetensors.index.json": "dd9920d8f44b7633b7d455c03b86455f4199d35a9d96f6fb7f702893442f6519",
+        "special_tokens_map.json": "a6188c1e366f8ed715e60ff39c46a8c500fc33508e2affeb23e8c547c5853193",
+        "tokenizer.json": "30d71356c5ba154006df5bbb4a0583fc434525ceeb2f27a7d8a237ce5db26dc6",
+        "tokenizer_config.json": "a178447e5b7165a9e1ad9c133cad418e948bf53467d03ef41753e179e57c18f6"
+      },
+      "completed_unix": 1789162398.1460068,
+      "result_sha256": "64591a298c8a71481b53af8e0605ed9ef65cf97b9b225784f85654d77ccdf64a",
+      "summary_sha256": "a9fcd3a38243569c4a5a432e8ea06d411659575005fc0dac9d3dba034a1bacf9",
+      "seven_task_macro": {
+        "ours": 0.5126013059066035,
+        "baseline": 0.5138324635634633,
+        "ours_minus_baseline_pp": -0.1231157656859774,
+        "paired_95_ci_pp": [
+          -0.9789277934706767,
+          0.7016188691855261
+        ]
+      },
+      "regenerable_downloads_removed": [
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_12500/config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_12500/generation_config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_12500/model-00001-of-00002.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_12500/model-00002-of-00002.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_12500/model.safetensors.index.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_12500/special_tokens_map.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_12500/tokenizer.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_12500/tokenizer_config.json"
+      ]
+    },
+    "dd_dclm_baseline_qc_20p_15000": {
+      "status": "complete",
+      "started_unix": 1789162407.3468385,
+      "model_file_sha256": {
+        "config.json": "841079c8b24bf3656156550e13b2ff8c2cec285ad565e0acf8981ef5876611d7",
+        "generation_config.json": "577d92aebd967ad8edcb7ca9a9e951cbab9b8fff7ff2e9dc8593d895d86ac8b9",
+        "model-00001-of-00002.safetensors": "35051b050e4122874b9a5ae3063336a1928ca803baa80c4a1256a59c7d41f1aa",
+        "model-00002-of-00002.safetensors": "1f05fd619948d3b2bd60160fddb218d9ac89cea99e26602acc2e9fc3984c0418",
+        "model.safetensors.index.json": "dd9920d8f44b7633b7d455c03b86455f4199d35a9d96f6fb7f702893442f6519",
+        "special_tokens_map.json": "a6188c1e366f8ed715e60ff39c46a8c500fc33508e2affeb23e8c547c5853193",
+        "tokenizer.json": "30d71356c5ba154006df5bbb4a0583fc434525ceeb2f27a7d8a237ce5db26dc6",
+        "tokenizer_config.json": "a178447e5b7165a9e1ad9c133cad418e948bf53467d03ef41753e179e57c18f6"
+      },
+      "completed_unix": 1789164232.5945206,
+      "result_sha256": "9235e2c80ccf335513fe90b8b509b04bd4bb2758a2b7cf6594f18cbd14f8f827",
+      "summary_sha256": "4e5c16cd464cd5cb2b04143725d652cfb6eb341fa3a4b2a40e3d2739250fb5bf",
+      "seven_task_macro": {
+        "ours": 0.5126013059066035,
+        "baseline": 0.5202162294831799,
+        "ours_minus_baseline_pp": -0.7614923576576406,
+        "paired_95_ci_pp": [
+          -1.6135633590519178,
+          0.08409467796001198
+        ]
+      },
+      "regenerable_downloads_removed": [
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_15000/config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_15000/generation_config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_15000/model-00001-of-00002.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_15000/model-00002-of-00002.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_15000/model.safetensors.index.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_15000/special_tokens_map.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_15000/tokenizer.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_15000/tokenizer_config.json"
+      ]
+    },
+    "tinyllama_early_10b": {
+      "status": "complete",
+      "started_unix": 1789168476.9985142,
+      "model_file_sha256": {
+        "config.json": "921d10e1cc6a37404ae93a2b494bede8ae00aac5b97e2862466f414661c371c7",
+        "generation_config.json": "eb2d264819d797a5ccbd6bb45430d9017d38a4e21c54ca8400851aa0a6f1e9c4",
+        "pytorch_model.bin": "3419d60bfecfbf933a1351bee764686ed56023882a2414f89642de943de9dde3",
+        "special_tokens_map.json": "6fa06efa2785e450051989a6f8fb4416b10149ded485ddd3f127a40734f5cfd0",
+        "tokenizer.json": "bcd04f0eadf90287bd26e1a183ac487d8a141b09b06aecb7725bbdd343640f2e",
+        "tokenizer.model": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+        "tokenizer_config.json": "f514e7c3008881b6ba7e6a0cdb44c71ce47dc335920dac143ae7bc788197e53a"
+      },
+      "converted_runtime_weight": {
+        "path": "model.safetensors",
+        "size": 4400216680,
+        "sha256": "757ed78026d5a4b8d3716a57ae08986c4d61f2e65efd0b0cf929a5f4effa8202",
+        "receipt_sha256": "dd66ced75ca63326668f7fe3d04ab9ccbccb486a1a12e288aaa350c0b30c09ad"
+      },
+      "completed_unix": 1789168743.5335617,
+      "result_sha256": "3ba80c8450665e358c5c06319a5c2242af97a7c6f86156559a56b44fb41a29b7",
+      "summary_sha256": "05b130683e0ec3d79fccb183a437ff84313c56c5d4a51c3cc41165fae0dcf4db",
+      "seven_task_macro": {
+        "ours": 0.5126013059066035,
+        "baseline": 0.407694458211109,
+        "ours_minus_baseline_pp": 10.490684769549455,
+        "paired_95_ci_pp": [
+          9.49712022038485,
+          11.444415355257558
+        ]
+      },
+      "converted_runtime_weights_removed": [
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/tinyllama_early_10b/model.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/tinyllama_early_10b/conversion-receipt.json"
+      ],
+      "regenerable_downloads_removed": [
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/tinyllama_early_10b/config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/tinyllama_early_10b/generation_config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/tinyllama_early_10b/pytorch_model.bin",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/tinyllama_early_10b/special_tokens_map.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/tinyllama_early_10b/tokenizer.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/tinyllama_early_10b/tokenizer.model",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/tinyllama_early_10b/tokenizer_config.json"
+      ]
+    },
+    "tinyllama_early_21b": {
+      "status": "complete",
+      "started_unix": 1789168766.378506,
+      "model_file_sha256": {
+        "config.json": "921d10e1cc6a37404ae93a2b494bede8ae00aac5b97e2862466f414661c371c7",
+        "generation_config.json": "eb2d264819d797a5ccbd6bb45430d9017d38a4e21c54ca8400851aa0a6f1e9c4",
+        "pytorch_model.bin": "d8ef3cb9e3e0493cc4ed1c2aec0388e6e827ec6a12da3a327878ecfb121812b9",
+        "special_tokens_map.json": "6fa06efa2785e450051989a6f8fb4416b10149ded485ddd3f127a40734f5cfd0",
+        "tokenizer.json": "bcd04f0eadf90287bd26e1a183ac487d8a141b09b06aecb7725bbdd343640f2e",
+        "tokenizer.model": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+        "tokenizer_config.json": "f514e7c3008881b6ba7e6a0cdb44c71ce47dc335920dac143ae7bc788197e53a"
+      },
+      "converted_runtime_weight": {
+        "path": "model.safetensors",
+        "size": 4400216680,
+        "sha256": "735f505cca2a0d63a97506e607766ff01ad0dec52e91ca570bebd0c7ed7b4011",
+        "receipt_sha256": "8261649e47ea59ef6ca280750c3edc7382d763fb78ee0a0ba5b8aeab669dfa85"
+      },
+      "completed_unix": 1789169579.2843254,
+      "result_sha256": "648d27d1c01e092fbef23e73439baaaaa26489ad8c343661afc157e581a05b89",
+      "summary_sha256": "5137e75f78049c9736c462ac9750af10af67276bd8f4cb7b0dd8efcebf915f0c",
+      "seven_task_macro": {
+        "ours": 0.5126013059066035,
+        "baseline": 0.4363878046471022,
+        "ours_minus_baseline_pp": 7.621350125950137,
+        "paired_95_ci_pp": [
+          6.683855052506811,
+          8.549670561132425
+        ]
+      },
+      "converted_runtime_weights_removed": [
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/tinyllama_early_21b/model.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/tinyllama_early_21b/conversion-receipt.json"
+      ],
+      "regenerable_downloads_removed": [
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/tinyllama_early_21b/config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/tinyllama_early_21b/generation_config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/tinyllama_early_21b/pytorch_model.bin",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/tinyllama_early_21b/special_tokens_map.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/tinyllama_early_21b/tokenizer.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/tinyllama_early_21b/tokenizer.model",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/tinyllama_early_21b/tokenizer_config.json"
+      ]
+    },
+    "weborganizer_dclm": {
+      "status": "complete",
+      "started_unix": 1789169599.6938355,
+      "model_file_sha256": {
+        "config.json": "1312008b0877d8ce480b1d97db785f4e5ffa504bdfbd397d027414ce3a56806d",
+        "generation_config.json": "3af6fe4698bf9baf85cdbdeecb9da5fc0473a9360d5b4f348062e4e670ab42dd",
+        "model-00001-of-00002.safetensors": "48691256277a41066ec4b0c0a72f9b59cbab4ad801d27a85afbb7e813dc62cda",
+        "model-00002-of-00002.safetensors": "2d9034d957b528a29b8a5b566df35bf2850b41315de3e5fac6d4caa0276a5a66",
+        "model.safetensors.index.json": "4ac97af86952068ce0366fd6b72cfa8db908cd36e087732413b30843511e4613",
+        "special_tokens_map.json": "10b8c8852c1e1f70b54d9aff61728408c28971c0e97a6c5a7b2debbd1d3e9c0c",
+        "tokenizer.json": "870f4e2baa6b683221fa52004d5d6f40ab8c9d31961617304b78c910c2c3caf2",
+        "tokenizer_config.json": "eee017c5bd133137f45907bd0a6e781e2ccd1a533734b7ed2a2f2f4446659809"
+      },
+      "converted_runtime_weight": null,
+      "completed_unix": 1789170410.3485622,
+      "result_sha256": "1c27f6b55e49a3c00452c18d194a5bcccced64396b0eac01993aa648310bb6b2",
+      "summary_sha256": "5be53e95c44b047c708ce2e17230ea9a91e0f66afb5cdae62bef94ca946abbbd",
+      "seven_task_macro": {
+        "ours": 0.5126013059066035,
+        "baseline": 0.5444427660331644,
+        "ours_minus_baseline_pp": -3.184146012656087,
+        "paired_95_ci_pp": [
+          -4.027083030918059,
+          -2.3441578797687956
+        ]
+      },
+      "converted_runtime_weights_removed": [],
+      "regenerable_downloads_removed": [
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/weborganizer_dclm/config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/weborganizer_dclm/generation_config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/weborganizer_dclm/model-00001-of-00002.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/weborganizer_dclm/model-00002-of-00002.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/weborganizer_dclm/model.safetensors.index.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/weborganizer_dclm/special_tokens_map.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/weborganizer_dclm/tokenizer.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/weborganizer_dclm/tokenizer_config.json"
+      ]
+    },
+    "dd_fineweb_edu_12500": {
+      "status": "complete",
+      "started_unix": 1789170421.610546,
+      "model_file_sha256": {
+        "config.json": "841079c8b24bf3656156550e13b2ff8c2cec285ad565e0acf8981ef5876611d7",
+        "generation_config.json": "577d92aebd967ad8edcb7ca9a9e951cbab9b8fff7ff2e9dc8593d895d86ac8b9",
+        "model-00001-of-00002.safetensors": "746a27ff674105219f058f2c2adc300665822e085c62dc302a3322704ce674bc",
+        "model-00002-of-00002.safetensors": "f93b250f29c912d54d7dde71415a70b58d3a6fb8e7e8518905df9703fc041e8d",
+        "model.safetensors.index.json": "dd9920d8f44b7633b7d455c03b86455f4199d35a9d96f6fb7f702893442f6519",
+        "special_tokens_map.json": "a6188c1e366f8ed715e60ff39c46a8c500fc33508e2affeb23e8c547c5853193",
+        "tokenizer.json": "30d71356c5ba154006df5bbb4a0583fc434525ceeb2f27a7d8a237ce5db26dc6",
+        "tokenizer_config.json": "a178447e5b7165a9e1ad9c133cad418e948bf53467d03ef41753e179e57c18f6"
+      },
+      "converted_runtime_weight": null,
+      "completed_unix": 1789171059.5964613,
+      "result_sha256": "3cd527251f6c7d383579639de3d096751d5d72f2963f7ffc9f36570a08c8312e",
+      "summary_sha256": "38cd2923b67c636c30978f271e3895ddc97eb1e1a1ee06f1dbec621478aa3381",
+      "seven_task_macro": {
+        "ours": 0.5126013059066035,
+        "baseline": 0.5119909937536472,
+        "ours_minus_baseline_pp": 0.0610312152956234,
+        "paired_95_ci_pp": [
+          -0.749832986210728,
+          0.8739283263319648
+        ]
+      },
+      "converted_runtime_weights_removed": [],
+      "regenerable_downloads_removed": [
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_12500/config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_12500/generation_config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_12500/model-00001-of-00002.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_12500/model-00002-of-00002.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_12500/model.safetensors.index.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_12500/special_tokens_map.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_12500/tokenizer.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_12500/tokenizer_config.json"
+      ]
+    },
+    "dd_fineweb_edu_15000": {
+      "status": "complete",
+      "started_unix": 1789171069.3192456,
+      "model_file_sha256": {
+        "config.json": "841079c8b24bf3656156550e13b2ff8c2cec285ad565e0acf8981ef5876611d7",
+        "generation_config.json": "577d92aebd967ad8edcb7ca9a9e951cbab9b8fff7ff2e9dc8593d895d86ac8b9",
+        "model-00001-of-00002.safetensors": "d9b9ea7937279a569bd6a875ba85ce303e5f5ae597b467a360cf96a0ea8e0551",
+        "model-00002-of-00002.safetensors": "280dedc57b08b04be051e2d90ab6e1227f1847c8ba6e4b72aede591819765741",
+        "model.safetensors.index.json": "dd9920d8f44b7633b7d455c03b86455f4199d35a9d96f6fb7f702893442f6519",
+        "special_tokens_map.json": "a6188c1e366f8ed715e60ff39c46a8c500fc33508e2affeb23e8c547c5853193",
+        "tokenizer.json": "30d71356c5ba154006df5bbb4a0583fc434525ceeb2f27a7d8a237ce5db26dc6",
+        "tokenizer_config.json": "a178447e5b7165a9e1ad9c133cad418e948bf53467d03ef41753e179e57c18f6"
+      },
+      "converted_runtime_weight": null,
+      "completed_unix": 1789171559.3445265,
+      "result_sha256": "0732ab3e064d924522ac0139c27210552875cfa0d12e40902b30fada791bbacc",
+      "summary_sha256": "58cb9e636e55834f5c61b6ae9959fd35108b435b0d6164aaf8e49ad7075e77dd",
+      "seven_task_macro": {
+        "ours": 0.5126013059066035,
+        "baseline": 0.5203228373495281,
+        "ours_minus_baseline_pp": -0.772153144292456,
+        "paired_95_ci_pp": [
+          -1.5886156973827572,
+          0.03892724298741531
+        ]
+      },
+      "converted_runtime_weights_removed": [],
+      "regenerable_downloads_removed": [
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_15000/config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_15000/generation_config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_15000/model-00001-of-00002.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_15000/model-00002-of-00002.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_15000/model.safetensors.index.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_15000/special_tokens_map.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_15000/tokenizer.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_15000/tokenizer_config.json"
+      ]
+    },
+    "dd_dclm_baseline_qc_20p_20000": {
+      "status": "complete",
+      "started_unix": 1789171569.1846294,
+      "model_file_sha256": {
+        "config.json": "841079c8b24bf3656156550e13b2ff8c2cec285ad565e0acf8981ef5876611d7",
+        "generation_config.json": "577d92aebd967ad8edcb7ca9a9e951cbab9b8fff7ff2e9dc8593d895d86ac8b9",
+        "model-00001-of-00002.safetensors": "ca7e89a284a0a9153d39639c657fef8381022bba9014c8a9577af51beb6ef259",
+        "model-00002-of-00002.safetensors": "f7491f53ebecd8bcf907536f141ca82a3ce206ce1bd55436ce78fe365d9b2f70",
+        "model.safetensors.index.json": "dd9920d8f44b7633b7d455c03b86455f4199d35a9d96f6fb7f702893442f6519",
+        "special_tokens_map.json": "a6188c1e366f8ed715e60ff39c46a8c500fc33508e2affeb23e8c547c5853193",
+        "tokenizer.json": "30d71356c5ba154006df5bbb4a0583fc434525ceeb2f27a7d8a237ce5db26dc6",
+        "tokenizer_config.json": "a178447e5b7165a9e1ad9c133cad418e948bf53467d03ef41753e179e57c18f6"
+      },
+      "converted_runtime_weight": null,
+      "completed_unix": 1789172219.5891938,
+      "result_sha256": "870bfe304e35288a765b92cbd19ef58dd5d7d0739d333a196010fa574e95e91f",
+      "summary_sha256": "819f6f61db329380195f68b33f9e7c7bc28fb1f90784a4cddc85183c34e56eee",
+      "seven_task_macro": {
+        "ours": 0.5126013059066035,
+        "baseline": 0.520780006178765,
+        "ours_minus_baseline_pp": -0.8178700272161386,
+        "paired_95_ci_pp": [
+          -1.6835287632776867,
+          0.07786723548217589
+        ]
+      },
+      "converted_runtime_weights_removed": [],
+      "regenerable_downloads_removed": [
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_20000/config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_20000/generation_config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_20000/model-00001-of-00002.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_20000/model-00002-of-00002.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_20000/model.safetensors.index.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_20000/special_tokens_map.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_20000/tokenizer.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_20000/tokenizer_config.json"
+      ]
+    },
+    "dd_dclm_baseline_qc_20p_42500": {
+      "status": "complete",
+      "started_unix": 1789172229.4413166,
+      "model_file_sha256": {
+        "config.json": "841079c8b24bf3656156550e13b2ff8c2cec285ad565e0acf8981ef5876611d7",
+        "generation_config.json": "577d92aebd967ad8edcb7ca9a9e951cbab9b8fff7ff2e9dc8593d895d86ac8b9",
+        "model-00001-of-00002.safetensors": "9c8a8c591e039ed1306a28e3592fc4c053d72bf88e05b761747f178f79196104",
+        "model-00002-of-00002.safetensors": "83db235cd459be84f9ba9e348a9ea44e255f5b64247935d1d9df967976df5ce7",
+        "model.safetensors.index.json": "dd9920d8f44b7633b7d455c03b86455f4199d35a9d96f6fb7f702893442f6519",
+        "special_tokens_map.json": "a6188c1e366f8ed715e60ff39c46a8c500fc33508e2affeb23e8c547c5853193",
+        "tokenizer.json": "30d71356c5ba154006df5bbb4a0583fc434525ceeb2f27a7d8a237ce5db26dc6",
+        "tokenizer_config.json": "a178447e5b7165a9e1ad9c133cad418e948bf53467d03ef41753e179e57c18f6"
+      },
+      "converted_runtime_weight": null,
+      "completed_unix": 1789172784.587128,
+      "result_sha256": "2f7fb668bc63b0d9a63d1c63ba90082c9776b18cf134ffa15815ea564fe7091d",
+      "summary_sha256": "94e9678ab8416e47756c9cdf9e3b6aeaec7f6186121510a6dc1703321323bff7",
+      "seven_task_macro": {
+        "ours": 0.5126013059066035,
+        "baseline": 0.5670621061061075,
+        "ours_minus_baseline_pp": -5.446080019950395,
+        "paired_95_ci_pp": [
+          -6.285912855732478,
+          -4.613892013605869
+        ]
+      },
+      "converted_runtime_weights_removed": [],
+      "regenerable_downloads_removed": [
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_42500/config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_42500/generation_config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_42500/model-00001-of-00002.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_42500/model-00002-of-00002.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_42500/model.safetensors.index.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_42500/special_tokens_map.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_42500/tokenizer.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_dclm_baseline_qc_20p_42500/tokenizer_config.json"
+      ]
+    },
+    "dd_fineweb_edu_10000": {
+      "status": "complete",
+      "started_unix": 1789172795.3472416,
+      "model_file_sha256": {
+        "config.json": "841079c8b24bf3656156550e13b2ff8c2cec285ad565e0acf8981ef5876611d7",
+        "generation_config.json": "577d92aebd967ad8edcb7ca9a9e951cbab9b8fff7ff2e9dc8593d895d86ac8b9",
+        "model-00001-of-00002.safetensors": "422ef5f118f88936f82bce8cb6d5071f21bea99f92a163422b0e8cd1ad9b2a80",
+        "model-00002-of-00002.safetensors": "a5c31aaae615d9102c5d7bc14cf0d94820a7e0cc41ff34ec7afb6c2723ab76e7",
+        "model.safetensors.index.json": "dd9920d8f44b7633b7d455c03b86455f4199d35a9d96f6fb7f702893442f6519",
+        "special_tokens_map.json": "a6188c1e366f8ed715e60ff39c46a8c500fc33508e2affeb23e8c547c5853193",
+        "tokenizer.json": "30d71356c5ba154006df5bbb4a0583fc434525ceeb2f27a7d8a237ce5db26dc6",
+        "tokenizer_config.json": "a178447e5b7165a9e1ad9c133cad418e948bf53467d03ef41753e179e57c18f6"
+      },
+      "converted_runtime_weight": null,
+      "completed_unix": 1789174272.5510118,
+      "result_sha256": "846e8554cb2388796384d6dc8db9ddb89f5a904b7c7503312b505793c5bb431a",
+      "summary_sha256": "ab2abc5ed91e3b653c1d7ad1912e983558cc26b4da61cc98cb45eeb2f82be6d8",
+      "seven_task_macro": {
+        "ours": 0.5126013059066035,
+        "baseline": 0.5082850732201251,
+        "ours_minus_baseline_pp": 0.43162326864784856,
+        "paired_95_ci_pp": [
+          -0.3889912799713344,
+          1.2618168092771755
+        ]
+      },
+      "converted_runtime_weights_removed": [],
+      "regenerable_downloads_removed": [
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_10000/config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_10000/generation_config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_10000/model-00001-of-00002.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_10000/model-00002-of-00002.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_10000/model.safetensors.index.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_10000/special_tokens_map.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_10000/tokenizer.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_10000/tokenizer_config.json"
+      ]
+    },
+    "dd_fineweb_edu_20000": {
+      "status": "complete",
+      "started_unix": 1789174282.4959543,
+      "model_file_sha256": {
+        "config.json": "841079c8b24bf3656156550e13b2ff8c2cec285ad565e0acf8981ef5876611d7",
+        "generation_config.json": "577d92aebd967ad8edcb7ca9a9e951cbab9b8fff7ff2e9dc8593d895d86ac8b9",
+        "model-00001-of-00002.safetensors": "b67a52017b9ceec0da09f3cd5ff0b0ca3d92b579618cc6bec45928e9ecf16ac3",
+        "model-00002-of-00002.safetensors": "00e8ec7f00693d286249c218b1c4925758345a225eb5406576f6509871091990",
+        "model.safetensors.index.json": "dd9920d8f44b7633b7d455c03b86455f4199d35a9d96f6fb7f702893442f6519",
+        "special_tokens_map.json": "a6188c1e366f8ed715e60ff39c46a8c500fc33508e2affeb23e8c547c5853193",
+        "tokenizer.json": "30d71356c5ba154006df5bbb4a0583fc434525ceeb2f27a7d8a237ce5db26dc6",
+        "tokenizer_config.json": "a178447e5b7165a9e1ad9c133cad418e948bf53467d03ef41753e179e57c18f6"
+      },
+      "converted_runtime_weight": null,
+      "completed_unix": 1789175133.800438,
+      "result_sha256": "e0bfebbc6241cfa6ca06ee0d8a1b8be2af19eb464fbca283a777883b0d334fcd",
+      "summary_sha256": "a84e394c7dd803115491cb20e631aa3b80fe6912ef45a7397cb2a4073248e16d",
+      "seven_task_macro": {
+        "ours": 0.5126013059066035,
+        "baseline": 0.5242602134971781,
+        "ours_minus_baseline_pp": -1.1658907590574579,
+        "paired_95_ci_pp": [
+          -2.004163946910706,
+          -0.33494172133003935
+        ]
+      },
+      "converted_runtime_weights_removed": [],
+      "regenerable_downloads_removed": [
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_20000/config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_20000/generation_config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_20000/model-00001-of-00002.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_20000/model-00002-of-00002.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_20000/model.safetensors.index.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_20000/special_tokens_map.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_20000/tokenizer.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_20000/tokenizer_config.json"
+      ]
+    },
+    "dd_fineweb_edu_42500": {
+      "status": "complete",
+      "started_unix": 1789175143.868655,
+      "model_file_sha256": {
+        "config.json": "841079c8b24bf3656156550e13b2ff8c2cec285ad565e0acf8981ef5876611d7",
+        "generation_config.json": "577d92aebd967ad8edcb7ca9a9e951cbab9b8fff7ff2e9dc8593d895d86ac8b9",
+        "model-00001-of-00002.safetensors": "d25807b3e1cbc21c57536c7c312cfb53524893520990b7772beee5671fa2ff8a",
+        "model-00002-of-00002.safetensors": "ab01af1bfa4334edbb072f16ca199b6c543d50d6f5ed01d691619bd9d8e1e6f1",
+        "model.safetensors.index.json": "dd9920d8f44b7633b7d455c03b86455f4199d35a9d96f6fb7f702893442f6519",
+        "special_tokens_map.json": "a6188c1e366f8ed715e60ff39c46a8c500fc33508e2affeb23e8c547c5853193",
+        "tokenizer.json": "30d71356c5ba154006df5bbb4a0583fc434525ceeb2f27a7d8a237ce5db26dc6",
+        "tokenizer_config.json": "a178447e5b7165a9e1ad9c133cad418e948bf53467d03ef41753e179e57c18f6"
+      },
+      "converted_runtime_weight": null,
+      "completed_unix": 1789175652.642155,
+      "result_sha256": "83ad07b9ed553f9f12d9df1761e3360d9cef7ce20b1014f374d4978dd432e7cb",
+      "summary_sha256": "6c43778fef926ba6eea358d74418e420fd5be9e2a90bda8ddc856cd3dfbadf49",
+      "seven_task_macro": {
+        "ours": 0.5126013059066035,
+        "baseline": 0.5507185469877426,
+        "ours_minus_baseline_pp": -3.8117241081139044,
+        "paired_95_ci_pp": [
+          -4.6517401890454435,
+          -2.9758123571903794
+        ]
+      },
+      "converted_runtime_weights_removed": [],
+      "regenerable_downloads_removed": [
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_42500/config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_42500/generation_config.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_42500/model-00001-of-00002.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_42500/model-00002-of-00002.safetensors",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_42500/model.safetensors.index.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_42500/special_tokens_map.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_42500/tokenizer.json",
+        "/home/user/pretrain/evaluations/efficiency-20260912-v1/models/dd_fineweb_edu_42500/tokenizer_config.json"
+      ]
+    },
+    "dd_dclm_baseline_10000": {
+      "status": "failed",
+      "started_unix": 1789175662.814611,
+      "error": "Download failed for dd_dclm_baseline_10000/model-00001-of-00002.safetensors: ConnectionError; partial retained",
+      "failed_unix": 1789176209.5423715
+    }
+  },
+  "new_training_tokens": 0,
+  "status": "failed",
+  "B_checkpoint": {
+    "bytes": 13200791363,
+    "parent_sha256": "7a3ebb609c2d79b1b6370531bed6fd173466d23f4847c1b8c589cc969790a933",
+    "path": "/home/user/pretrain/continuation/20260911-v1/pilot-B/resume.pth",
+    "saved_unix": 1789159491.209094,
+    "sha256": "51de78a08b15fde30042e47553ca4cb2e5d3e65f280be86b5b362683b4d049af",
+    "step": 61
+  },
+  "imported_completed_jobs": [
+    "dd_dclm_baseline_qc_20p_10000",
+    "dd_dclm_baseline_qc_20p_12500",
+    "dd_dclm_baseline_qc_20p_15000",
+    "pythia_1b"
+  ],
+  "superseded_receipt_sha256": "96e3508031c2395851066968f3bfc667cc59401c1b232f24a5012f61015604cd",
+  "failure_preserved_in": "/home/user/pretrain/evaluations/efficiency-20260912-v1/receipt-plan-v3-failed-tiny10b.json",
+  "pid": 3208952,
+  "updated_unix": 1789176209.5444822,
+  "current_job": "dd_dclm_baseline_10000",
+  "error": "Download failed for dd_dclm_baseline_10000/model-00001-of-00002.safetensors: ConnectionError; partial retained"
+}

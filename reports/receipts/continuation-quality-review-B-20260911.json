@@ -1,0 +1,115 @@
+{
+  "branch": "B",
+  "manifest_paths": {
+    "web": "/home/user/pretrain/continuation/20260911-v1/b-reviewed-v2/web/manifest.json",
+    "dclm": "/home/user/pretrain/continuation/20260911-v1/b-reviewed-v2/dclm/manifest.json",
+    "math": "/home/user/pretrain/continuation/20260911-v1/b-reviewed-v2/math/manifest.json",
+    "code": "/home/user/pretrain/continuation/20260911-v1/b-reviewed-v2/code/manifest.json",
+    "narrative": "/home/user/pretrain/continuation/20260911-v1/b-reviewed-v2/narrative/manifest.json"
+  },
+  "manifests": {
+    "web": "b7ecbba1a1707795537be59df8a1a563a446bced154ab3fb895881075995c674",
+    "dclm": "ee05c089e371d93db853856b885111548372ba6c416e68abd281a8c5f499568e",
+    "math": "1d5b1a27c1e66e0f47501d1742e7bf2a11f3baebd01d694cf4295317266a373e",
+    "code": "cb8491cfc620fa8f92c590252fbd6fd9eef097c4284078d19c9611c44e2d633e",
+    "narrative": "07e91e78de81eaa3d61f9356b3b408081d5253b46c37928b331c3b1b1f2e1eff"
+  },
+  "available_input_tokens": {
+    "web": 62025279,
+    "dclm": 69493884,
+    "math": 9980679,
+    "code": 17508705,
+    "narrative": 10570791
+  },
+  "required_input_tokens": {
+    "web": 39709620,
+    "dclm": 69491835,
+    "math": 9927405,
+    "code": 9927405,
+    "narrative": 9927405
+  },
+  "program_sha256": {
+    "build_continuation_web.py": "14145db59e80da50fffa20fff8e3ca830eab4b7a48a2667c9160401c2e5ddda5",
+    "continuation_common.py": "711f0505b82976cd06287c8bf5254991b1ff9183cf8b44bb3c3cc682aeddc260",
+    "continuation_general_quality.py": "6682e1ad67b64d81e2d2ceee8db274f31eb868407a141069ea1664e6192b9953",
+    "continuation_math_quality.py": "e1812b2e27ef329d6230a9fb5fb6a9a89ba612d47881dc206ed78fd5e2a384b4",
+    "continuation_quality.py": "c100d8448faf0017c81894c032f41e24493bab4beae2c3fc31554d3433ac2ee0",
+    "continuation_web_quality.py": "5bc6a28dfd3dfce334d957fd850d7e69dc7d8a8e020c0833dee254e2514cde49",
+    "curate_continuation.py": "06614775114626c823eac410072cf48b55cf615f4d52664514e7d85a3c02cfec",
+    "data_module.py": "aef4ab86cc4749a39cdcba3299bb94078b4c5d71bfa22d9c25549b58aaa42579",
+    "pack_data.py": "e6ce3b9ce6602bd3ef3aff4c3c1514ab71ff2df9120afb8e29cad43d9ea9d415",
+    "prepare_continuation.py": "ac935ba96b1e19949fd873d6228c9d8372abc0fa4d3c17c6cd2ac63407760864",
+    "refine_continuation_general.py": "a0144555824404ac6ca59d572fe5f3d5061311f76f471977e7a9a94ac24ad95f",
+    "refine_continuation_math.py": "d04d1a7e012b6bd12d36fc20cd515593128c798b23e7318a2969243a5b50fd44",
+    "run_continuation.py": "32be4bd6f7eff60ae9f447aff1f28f97baad42046415056871506acfcde767ca",
+    "source_docs.py": "f53a3bc8df592985de8cbf10a3604cd7e10cc56a82c99c902ce776cd3a71ea58",
+    "prepare_continuation_b.py": "2f0fce88d79e1d9f317446fdf5147dd7fa63e9e2cea1a1d1ccebc9c04b142d21",
+    "prepare_continuation_b_verified.py": "7672066bf33abcb9753453c8828b73324b08fa08a7cd53ea75e921c00df5f840",
+    "continuation_narrative_quality.py": "fde63bf063c78ba5c898caefc57564366f8384c815a149cbd498cdf79f865a04",
+    "refine_continuation_b_review.py": "83a2793d2fe272c1e6bd95908c172b5299220b97dc7b7c33add46f08dc26de19",
+    "audit_continuation_narrative.py": "8b0370a60ba84caa8730236a27c3d7d63e9cc8b4232e07d3aab8afad12c456b3",
+    "launch_continuation.py": "10ee4c01d791c1c27f76427d4548be12f049099d3b09da627bde4c7ebfb3a635",
+    "finalize_continuation_b_review.py": "e06cebd34eb0dcbe2f3652a3ae6b3dbecb3265533d59355296f742069b5fe3b2"
+  },
+  "sample_files": {
+    "/home/user/pretrain/continuation/20260911-v1/curated-v2/code/quality-samples.local.json": "874e9335fb477ad63b1b93c288cb5959a2d5e29ce1f6a01db788cd7ab8cc7a8d",
+    "/home/user/pretrain/continuation/20260911-v1/focused-web-score3-v4/quality-samples.local.json": "9b1f1f7de2671b3dc703265b12399fd9eb86313bce13429858e87ff115865e32",
+    "/home/user/pretrain/continuation/20260911-v1/refined-v3/dclm/quality-samples.local.json": "4d5515bf081719f8efd537d9c23a6135e551a477ac361694968fa27e84ccd0e7",
+    "/home/user/pretrain/continuation/20260911-v1/refined-v3/math-original/quality-samples.local.json": "86d76c2cafb40aa058e1236b939b2da05b7fe09ed0febfb0198835867b6393ae",
+    "/home/user/pretrain/continuation/20260911-v1/refined-v3/math-refill/quality-samples.local.json": "73ceefbe7482c18b6a22bfa67139b392a055f8f2a38c0ba59333c93c4bf068ee",
+    "/home/user/pretrain/continuation/20260911-v1/b-candidate-v1/new-math/quality-samples.local.json": "5028f2a01b45757007be88a51383b972d86e3b45756d40395a3a222ffb8cb68d",
+    "/home/user/pretrain/continuation/20260911-v1/b-candidate-v1/new-dclm/quality-samples.local.json": "515a3d1614ac786b1c77bdf8c3fd00649aa4ffa294062a6e6044a5bc601bb5b0",
+    "/home/user/pretrain/continuation/20260911-v1/b-candidate-v1/new-narrative/quality-samples.local.json": "a6aa7f906890c17487ca9d02bf06b12b341fd0659444e9048ea0c61566250011",
+    "/home/user/pretrain/continuation/20260911-v1/b-reviewed-v1/new-dclm/quality-samples.local.json": "d3ed58474a793ae364d8e5701a30b522328166ad903f8aac462a23d54d24508c",
+    "/home/user/pretrain/continuation/20260911-v1/b-reviewed-v1/new-narrative/quality-samples.local.json": "dd61b9fcb08c6fb201ef4efb553ce8723c02872f1ab3f4d40330be8eb62f469b",
+    "/home/user/pretrain/continuation/20260911-v1/b-reviewed-v2/new-dclm/quality-samples.local.json": "f784b7022c629dae3473279701f58852946a0ac2ff1f3c3e6be7a57ff0413dd7"
+  },
+  "parent_quality_review_sha256": "3953af90feb563cb3686ec03de5ba913401a7ca6d0122d3df9364b2afdebce62",
+  "input_verification_path": "/home/user/pretrain/continuation/20260911-v1/b-reviewed-v2/input-verification.json",
+  "input_verification_sha256": "314f925bc21fbee246519303a49c868ad7791eee4d686cba6d25f64f887aa675",
+  "free_bytes_observed": 35391590400,
+  "pilot_prediction_tokens": 198451200,
+  "experiment_prediction_token_cap": 2000000000,
+  "decision": "pass",
+  "reviewer": "Codex assistant",
+  "require_program_binding": true,
+  "review_scope": "Admission to the independent 190-step B pilot only. Not a factual-correctness certificate, human review, or approval for the 1.6B main stage.",
+  "review_method": "Read short head/middle/tail excerpts from 40 hash-priority candidate books, 20 new math documents, and 20 new DCLM documents; expanded to 3 replacement books and all 24 remaining DCLM sample documents after exclusions. Reused the hash-bound earlier A review for common source pools.",
+  "sampled_document_count": 107,
+  "previous_A_audit_document_count": 200,
+  "semantic_error_rate": null,
+  "automatic_promotion": false,
+  "parent_initialization": "Original own 20B native checkpoint with original Adam state; never pilot A or pretrained TinyLlama weights.",
+  "recipe": "30% original replay, 35% fresh DCLM, 20% fresh web, 5% narrative, 5% math, 5% code.",
+  "narrative_source": {
+    "repo": "common-pile/project_gutenberg_filtered",
+    "revision": "3cdf6879c807f4e4e063f2ceb23bc268d8c29ab7",
+    "file": "project_gutenberg-dolma-0000.json.gz",
+    "sha256": "f7e3716e1e2be607a044920ffec69d1395598cca178d4ccbbd343f206b31effb",
+    "final_intact_books": 98
+  },
+  "observations": {
+    "narrative": "Coherent fiction, memoirs, translated stories and some literary criticism. Excluded one book declaring missing text and one with repeated C1 encoding errors; the partially packed final book was excluded. Publisher credits, front matter, archaic language, historical prejudices, verse quotations and image captions remain. Not all-fiction or a modern-values/factual reference corpus.",
+    "dclm": "Inspected all 44 new document samples; final refill has 38 intact documents after five observed exclusions and one packing-tail exclusion. Removed a meme/social UI page, an inaccurate historical summary, local provider promotion, threat copypasta and a context-free event fragment. Broad news/opinions, interviews, gameplay reviews, educational prose and discussions remain, including contentious comments and boilerplate; factual correctness of all claims is not certified.",
+    "math": "Same source/artifact gate as A, with a new cached-source refill. Excerpts include derivations, question/answer discussions and corrections. Unresolved attempts, absent-figure references and some duplicated HTML/math rendering remain.",
+    "shared_sources": "Original A web/math/code/DCLM pools and their review are preserved and hash verified. New B refinements apply only to the tiny refill and narrative source, not retroactive editing of A or the original replay."
+  },
+  "input_audit_boundary": "Initial math/DCLM refills received post-build verification of actual frozen indices and old document DB; narrative build and review curation passed pre/post checks. The separate verifier preserves original builder hashes.",
+  "tests": {
+    "local_passed": 98,
+    "local_cuda_skipped": 1,
+    "remote_new_evaluation_entry": 2,
+    "remote_new_analysis": 40,
+    "remote_data_reserve_and_cli": 3,
+    "remote_narrative_and_index_checks": 15,
+    "remote_review_filters": 2
+  },
+  "limitations": [
+    "Assistant excerpt review, not independent human review or a calibrated whole-corpus semantic error estimate.",
+    "Source/title heuristics introduce topic and historical-period bias; metadata license labels are not independent legal certification.",
+    "Exact and sampled-span decontamination are not exhaustive paraphrase detection; old BoolQ contamination limitations remain.",
+    "Public benchmarks have been inspected; future scores are not an untouched hidden test.",
+    "No claim of surpassing TinyLlama or preserving every downstream ability before B evaluation.",
+    "All pilots, failures and recomputation share the same 2B training-token cap; original model remains available."
+  ]
+}
