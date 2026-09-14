@@ -1,0 +1,48 @@
+{
+  "schema_version": "2026-09-14-v1",
+  "status": "authorized_cavr_mechanism_development_v1",
+  "experiment_id": "query_ce_gpu_time_matched_mechanism_evaluation_v1",
+  "authorized_by_user": true,
+  "test_split_use_authorized": false,
+  "training_protocol": {
+    "path": "/home/user/l20-vl-1.2b/query_ce_gpu_time_matched_protocol_v1.json",
+    "sha256": "190bd371decce00db1b963941a59ff1465a07d7eca3a3fe882cfddd5563d2499"
+  },
+  "arms": {
+    "query_ce": {
+      "run": "/home/user/l20-vl-1.2b/runs/binding-query-ce-49-time-matched-seed20260930-v1"
+    }
+  },
+  "parents": {
+    "language": "/home/user/pretrain/publish/L20-1B-20B-Base",
+    "vision": "/home/user/l20-vl-1.2b/models/siglip2-base-patch16-224-75de2d55"
+  },
+  "data": {
+    "manifest": "/home/user/l20-vl-1.2b/data/diagnostic/binding-intervention-v1/manifest.jsonl",
+    "manifest_sha256": "084110ebff7f7d9dc3d5249a967b2efdcecd27e56827cb98ee69c8309f4b3754",
+    "allowed_splits": [
+      "mechanism_dev",
+      "selection_dev"
+    ],
+    "final_test": "sealed_and_absent"
+  },
+  "source_code": {
+    "mechanism_evaluator_sha256": "c03b177adc74e3e54a301779bd810b6c3eea0fa7c6b9d498fbce1cef9b1e16bd",
+    "mechanism_evaluator_test_sha256": "aa6b0055fefc8bdd0282696a7fbc1d8ab96e1b5693d0dc6840984350a2ff93af",
+    "modeling_sha256": "7ee504253640c9c7ce7e121b212a31d16d9e57ef9e05f55ebcbd67573febeac9",
+    "trainer_sha256": "6f4365a7d6511c4e797ef64eed41c02fb5e8f2b4a2d727b359d6b46a1260b0b8",
+    "counterfactual_losses_sha256": "566c43764013a8bb98a6343b18b260924c2396b1ae1e6424cf2fd77aedcbac39"
+  },
+  "selected_checkpoint": {
+    "step": 800,
+    "selection_summary": "/home/user/l20-vl-1.2b/evidence/query-ce-gpu-time-matched-evaluation-v1/summary.json",
+    "selection_summary_sha256": "a0e52bb9d4eaf3d2c4120916e4ac6a9f01687a5bd586377da5b62162d3a760ca"
+  },
+  "primary_mechanism_metrics": [
+    "affected_address_all_variants_percent",
+    "affected_swapped_base_edit_joint_percent",
+    "affected_invariant_swapped_correct_percent",
+    "affected_causal_six_way_percent"
+  ],
+  "claim_boundary": "Held-out synthetic development mechanism evidence for the GPU-time-matched CE control only. This is not final-test, external real-image, multi-seed, or global-novelty evidence."
+}

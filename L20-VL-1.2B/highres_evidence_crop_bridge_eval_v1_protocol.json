@@ -1,0 +1,127 @@
+{
+  "schema_version": "2026-09-14-v1",
+  "experiment_id": "highres_evidence_crop_bridge_development_selection_v1",
+  "status": "authorized_highres_evidence_crop_bridge_development_selection_only_v1",
+  "purpose": "Evaluate four predeclared isolated crop-bridge checkpoints on development and select at most one using crop usefulness, wrong-crop sensitivity, paired-family accuracy, and candidate-order invariance.",
+  "parameter_update_authorized": false,
+  "sealed_test_access_authorized": false,
+  "prerequisites": {
+    "generation_receipt": {
+      "path": "/home/user/l20-vl-1.2b/evidence/highres-evidence-search-pilot-v1-generation.json",
+      "sha256": "38018a5c16ae0c5a0f30f9d4ce2680d753bd29c26e6eec6bf5dae451e2d6d0f3"
+    },
+    "primary_visual_audit": {
+      "path": "/home/user/l20-vl-1.2b/evidence/highres-evidence-search-pilot-v1-primary-visual-audit.json",
+      "sha256": "c247d81024367f7e872d36d99e5950079aca2b54bd5021521aabe05d63d82845"
+    },
+    "preprocessing_floor": {
+      "path": "/home/user/l20-vl-1.2b/evidence/highres-evidence-preprocessing-floor-v1.json",
+      "sha256": "3990d1a73dba0977fa6447c3ff646ea39d6b055edece90cce0804b727013350d"
+    },
+    "frozen_responder_floor": {
+      "path": "/home/user/l20-vl-1.2b/evidence/highres-evidence-responder-development-floor-v1.json",
+      "sha256": "323f236a1c7104210d5d1e82be6d43501cd70873a7849e3b16d72b6fb083c7c0"
+    },
+    "training_protocol": {
+      "path": "/home/user/l20-vl-1.2b/highres_evidence_crop_bridge_train_v1_protocol.json",
+      "sha256": "8f9635ec1ea6f2ca7394e2f16dd5bc562afe42e7a59d1a4b0f02f67f2a68c0da"
+    },
+    "training_run": {
+      "path": "/home/user/l20-vl-1.2b/runs/highres-evidence-crop-bridge-v1/run.json",
+      "sha256": "cef86b07f154f39a9ce6bd01cd5ab4ca12d384d1c423e64392856aede70347bb"
+    },
+    "manifest": {
+      "path": "/home/user/l20-vl-1.2b/data/highres-evidence-search-pilot-v1/manifest.jsonl",
+      "sha256": "ddff8c102a9b7533ae5f934f80d5777e67bcc0668651db41ec5781edf10710db"
+    }
+  },
+  "parents": {
+    "language": "/home/user/pretrain/publish/L20-1B-20B-Base",
+    "language_release_manifest_sha256": "83e9a0982f96cfec65b109034669a9cc913e8b870201d2323805aecdaeabb051",
+    "vision": "/home/user/l20-vl-1.2b/models/siglip2-base-patch16-224-75de2d55",
+    "vision_artifacts": {
+      "config.json": "fe8b5fe6d5734360678fd71c11c21e1ea3364bd8598d34295d9206335973ffd7",
+      "model.safetensors": "612923381c76ec5a9bed335d1c48827e3f2e506ac31b044b63b2031fadee6a0b",
+      "preprocessor_config.json": "9b36b57ebaf20f09bf4c22100ccc21877ea6bfe5aead0c00c59f8af8ccefacfc"
+    },
+    "bridge": "/home/user/l20-vl-1.2b/runs/stage-d-d1-A_spatial_49-seed20260930-v1/step-000700/bridge.safetensors",
+    "bridge_sha256": "d4b04aa98e5430a1fe5a11918da87a67007d283116b4e843c1d640fc7c31f6ce",
+    "language_adapter": "/home/user/l20-vl-1.2b/runs/stage-d-d1-A_spatial_49-seed20260930-v1/step-000700/language_adapter",
+    "language_adapter_files": {
+      "adapter_config.json": "beb25b1266075702a22f78be2daa5f03625a0198514f0137a1284e974b06fc9b",
+      "adapter_model.safetensors": "b6b31eb6927d27ba2a0dbdc71f50adca68f95b849f39a05bdbba532cf61cbaa9"
+    }
+  },
+  "architecture": {
+    "visual_tokens": 196,
+    "vision_feature_layer": -1,
+    "compressor": "spatial_query",
+    "output_visual_tokens": 49,
+    "target_ratio": 4
+  },
+  "checkpoints": [
+    {
+      "step": 70,
+      "path": "/home/user/l20-vl-1.2b/runs/highres-evidence-crop-bridge-v1/step-000070/crop_bridge.safetensors",
+      "sha256": "2c8035009ef779c0af31627fd0c805ef9a21b00f810ae65c10b5f7b8953724b2"
+    },
+    {
+      "step": 140,
+      "path": "/home/user/l20-vl-1.2b/runs/highres-evidence-crop-bridge-v1/step-000140/crop_bridge.safetensors",
+      "sha256": "9ef26b80ab3b99e89139f757956cf972c5b4d0b04d254755dbc93d867efff46e"
+    },
+    {
+      "step": 210,
+      "path": "/home/user/l20-vl-1.2b/runs/highres-evidence-crop-bridge-v1/step-000210/crop_bridge.safetensors",
+      "sha256": "2e1aff42e189bf74efab026f21511df4f596e2e91dbfa6b5e1acc2aa76a0e185"
+    },
+    {
+      "step": 280,
+      "path": "/home/user/l20-vl-1.2b/runs/highres-evidence-crop-bridge-v1/step-000280/crop_bridge.safetensors",
+      "sha256": "b1029e6e358d5117d4ea1e02db19225c0d72da1606ea62cbfd374d1be66e9333"
+    }
+  ],
+  "data": {
+    "root": "/home/user/l20-vl-1.2b/data/highres-evidence-search-pilot-v1",
+    "manifest": "/home/user/l20-vl-1.2b/data/highres-evidence-search-pilot-v1/manifest.jsonl",
+    "allowed_split": "development",
+    "blocked_split": "sealed_test",
+    "split_unit": "scene_family"
+  },
+  "evaluation": {
+    "conditions_all_tasks": ["global", "no_image"],
+    "conditions_local_task": ["crop", "global_crop", "global_mismatched_crop"],
+    "candidate_scoring": "mean non-EOS answer-token log probability",
+    "candidate_order_checks": ["normal", "reversed"],
+    "feature_batch_images": 32,
+    "batch_rows": 4,
+    "max_text_tokens": 64,
+    "precision": "bfloat16"
+  },
+  "statistics": {
+    "bootstrap_samples": 10000,
+    "seed": 20260914,
+    "cluster_unit": "scene_family"
+  },
+  "gate": {
+    "minimum_global_crop_row_accuracy": 0.8,
+    "minimum_global_crop_family_joint_accuracy": 0.65,
+    "minimum_global_crop_minus_global_ci95_low": 0.3,
+    "minimum_true_minus_mismatched_ci95_low": 0.3,
+    "candidate_order_invariance_required": true,
+    "rationale": "Because the task is deterministic and the oracle crop is linearly readable at 100%, the responder must show high absolute paired accuracy and a large statistically positive dependence on the correct crop rather than merely learning a digit prior."
+  },
+  "selection_rule": "Among checkpoints passing every gate, maximize global_crop family-joint accuracy, then row accuracy, then true-minus-mismatched point estimate, then choose the earliest step.",
+  "source_code": {
+    "evaluator_sha256": "71650cb8b0f765df1ca90eea237c38be2da00e705afc6807eb6bcd75a6428b8d",
+    "test_sha256": "6cd22d09e3c9d5880245c24e8a6fdf5efb11255520567749859e5370247414a0",
+    "shared_evaluator_sha256": "486c2fe177f4af9c2e3f94ca4f6638029ecf5c2ad7620b63d2f4c20da7dc1b72",
+    "shared_trainer_sha256": "63e7f909d5e75b706bcd160eb87a92413e6a9da5981b8a28b9d310c06cb5a2f9",
+    "modeling_sha256": "7ee504253640c9c7ce7e121b212a31d16d9e57ef9e05f55ebcbd67573febeac9"
+  },
+  "output": {
+    "receipt": "/home/user/l20-vl-1.2b/evidence/highres-evidence-crop-bridge-development-selection-v1.json",
+    "predictions": "/home/user/l20-vl-1.2b/evidence/highres-evidence-crop-bridge-development-selection-v1-predictions.jsonl"
+  },
+  "claim_boundary": "This is development-only model selection on 24 local-evidence scene families from one deterministic synthetic rendering family, using programmatic oracle crops and finite candidate scoring. A pass supports only the crop-responder mechanism. It does not establish learned localization, natural-image OCR, free-form generation, preservation of unrelated skills, sealed-test generalization, or superiority over another VLM."
+}
