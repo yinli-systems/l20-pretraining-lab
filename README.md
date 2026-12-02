@@ -4,11 +4,11 @@
 
 [![CI](https://github.com/yinli-systems/l20-pretraining-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/yinli-systems/l20-pretraining-lab/actions/workflows/ci.yml)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
-[![Language weights](https://img.shields.io/badge/Hugging_Face-L20--1B--20B--Base-yellow.svg)](https://huggingface.co/AliceYin/L20-1B-20B-Base)
+[![Language weights](https://img.shields.io/badge/Hugging_Face-Prelude--1B--Base-yellow.svg)](https://huggingface.co/epode-ai/Prelude-1B-Base)
 
 [Language results](results/language-model/README.md) · [Model card](pretraining/MODEL_CARD.md) · [Multimodal results](results/2026-09-28/README.md) · [Reproduce](docs/reproducibility.md)
 
-A released English base language model, trained with a new tokenizer and random
+A released English base language model, [Prelude-1B-Base](https://huggingface.co/epode-ai/Prelude-1B-Base) (originally L20-1B-20B-Base), trained with a new tokenizer and random
 model initialization. This repository pairs the training implementation with a
 **36-checkpoint, same-protocol comparison** and follow-on multimodal experiments.
 The language release and the experimental VLM are separate artifacts.
@@ -131,4 +131,4 @@ preserved by hash in the [migration map](docs/layout-migration.json).
 
 Repository code and documentation: [MIT](LICENSE). External datasets, encoders,
 baseline models and generated artifacts retain their own terms. Language weights
-keep their existing Hugging Face name. Part of [Pretraining Lab](https://github.com/yinli-systems/pretraining-lab).
+are available as [Prelude-1B-Base](https://huggingface.co/epode-ai/Prelude-1B-Base); historical evidence retains the original checkpoint name. Part of [Pretraining Lab](https://github.com/yinli-systems/pretraining-lab).
