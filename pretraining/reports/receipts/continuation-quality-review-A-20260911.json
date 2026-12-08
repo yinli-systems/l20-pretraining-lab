@@ -23,19 +23,19 @@
   "required_input_tokens": {"web": 59068572, "dclm": 59068572, "math": 4169715, "code": 16676811},
   "program_sha256": {
     "build_continuation_web.py": "14145db59e80da50fffa20fff8e3ca830eab4b7a48a2667c9160401c2e5ddda5",
-    "continuation_common.py": "711f0505b82976cd06287c8bf5254991b1ff9183cf8b44bb3c3cc682aeddc260",
+    "continuation_common.py": "94a5b5a70ec9e8a5700eb80a31cdc7e18c582b94b926fbaef4fc3557e03c0121",
     "continuation_general_quality.py": "6682e1ad67b64d81e2d2ceee8db274f31eb868407a141069ea1664e6192b9953",
     "continuation_math_quality.py": "e1812b2e27ef329d6230a9fb5fb6a9a89ba612d47881dc206ed78fd5e2a384b4",
     "continuation_quality.py": "c100d8448faf0017c81894c032f41e24493bab4beae2c3fc31554d3433ac2ee0",
     "continuation_web_quality.py": "5bc6a28dfd3dfce334d957fd850d7e69dc7d8a8e020c0833dee254e2514cde49",
     "curate_continuation.py": "06614775114626c823eac410072cf48b55cf615f4d52664514e7d85a3c02cfec",
-    "data_module.py": "aef4ab86cc4749a39cdcba3299bb94078b4c5d71bfa22d9c25549b58aaa42579",
+    "data_module.py": "d333bd5b4da9ac23167efd4ae7b101b709ceb121631cce91b0f9fcb8ee27f217",
     "pack_data.py": "e6ce3b9ce6602bd3ef3aff4c3c1514ab71ff2df9120afb8e29cad43d9ea9d415",
     "prepare_continuation.py": "ac935ba96b1e19949fd873d6228c9d8372abc0fa4d3c17c6cd2ac63407760864",
     "refine_continuation_general.py": "a0144555824404ac6ca59d572fe5f3d5061311f76f471977e7a9a94ac24ad95f",
     "refine_continuation_math.py": "d04d1a7e012b6bd12d36fc20cd515593128c798b23e7318a2969243a5b50fd44",
     "run_continuation.py": "32be4bd6f7eff60ae9f447aff1f28f97baad42046415056871506acfcde767ca",
-    "source_docs.py": "f53a3bc8df592985de8cbf10a3604cd7e10cc56a82c99c902ce776cd3a71ea58"
+    "source_docs.py": "98aa15ed924871c64b56fbda35047d90eafb47e1c4022fb2fa9cd525b6b973ed"
   },
   "sample_files": {
     "/home/user/pretrain/continuation/20260911-v1/curated-v2/code/quality-samples.local.json": "874e9335fb477ad63b1b93c288cb5959a2d5e29ce1f6a01db788cd7ab8cc7a8d",

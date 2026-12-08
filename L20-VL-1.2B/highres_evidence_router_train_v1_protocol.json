@@ -8,23 +8,23 @@
   "prerequisites": {
     "generation_receipt": {
       "path": "/home/user/l20-vl-1.2b/evidence/highres-evidence-search-pilot-v1-generation.json",
-      "sha256": "38018a5c16ae0c5a0f30f9d4ce2680d753bd29c26e6eec6bf5dae451e2d6d0f3"
+      "sha256": "f428536e9fdbd82311be8e2915fdba64c64ec298beef995727a97b4f4d0299fa"
     },
     "primary_visual_audit": {
       "path": "/home/user/l20-vl-1.2b/evidence/highres-evidence-search-pilot-v1-primary-visual-audit.json",
-      "sha256": "c247d81024367f7e872d36d99e5950079aca2b54bd5021521aabe05d63d82845"
+      "sha256": "7a98153494eb3ca507cb76f86597710f5b04c5753b9d7879a1a7d3969e666556"
     },
     "crop_bridge_training_run": {
       "path": "/home/user/l20-vl-1.2b/runs/highres-evidence-crop-bridge-v1/run.json",
-      "sha256": "cef86b07f154f39a9ce6bd01cd5ab4ca12d384d1c423e64392856aede70347bb"
+      "sha256": "0859334744a68a738b1e6dcfd6e1b0be2b38be330f38687c53efb4b09f2c15fd"
     },
     "crop_bridge_selection": {
       "path": "/home/user/l20-vl-1.2b/evidence/highres-evidence-crop-bridge-development-selection-v1.json",
-      "sha256": "245b5c6f9b0bb41c518fe3e4de5a25fdebd047af52a62ca757d669f27dfe4334"
+      "sha256": "a045769aacffc4236be06ab92c3b0fe3d3f6938ca796ee77f78b4fa78ae1eae9"
     },
     "crop_bridge_confirmation": {
       "path": "/home/user/l20-vl-1.2b/evidence/highres-evidence-crop-bridge-sealed-confirmation-v1.json",
-      "sha256": "13536a0f56cf54b8232cedad65126d69c8247484bdd05e2b2503c020c43a86ac"
+      "sha256": "08998b3bfa7751788883ef42a8ca66a1071017c3091707ce7e89b719a76f57ff"
     },
     "manifest": {
       "path": "/home/user/l20-vl-1.2b/data/highres-evidence-search-pilot-v1/manifest.jsonl",

@@ -319,7 +319,7 @@
     },
     "train_stage_a_full_token.py": {
       "path": "/home/user/l20-vl-1.2b/train_stage_a_full_token.py",
-      "sha256": "e5263492be372008e50f4fde4420699d731cdb80f79fdad868027eb281e2f52d"
+      "sha256": "78046f05e4d8442a446b925cd46216e2b73f0605ad512d41b85ea3e52997353d"
     },
     "validate_stage_d_confirmation_protocol.py": {
       "path": "/home/user/l20-vl-1.2b/validate_stage_d_confirmation_protocol.py",
@@ -337,11 +337,11 @@
   "source_files": {
     "data_admission": {
       "path": "/home/user/l20-vl-1.2b/stage_d_data_admission_v2.json",
-      "sha256": "dd33bd6fdd472b7b32cc56f9a70cb072c1158b03a7cfec6c2bdf645195b12d1c"
+      "sha256": "f09b3266cb4050a4ba75f80799c5deddb3fd0d82608df025568ead84507c1418"
     },
     "data_protocol": {
       "path": "/home/user/l20-vl-1.2b/stage_d_data_protocol_v2.json",
-      "sha256": "0e776b0ac5cf466a3ffdc98768c41a843fffd1ffd9188d0fac53bea8b416a4fe"
+      "sha256": "275eaae7d5c8a29da31d86379cc6372454375e57e232c250272e6ca51fb137c0"
     },
     "human_audit": {
       "path": "/home/user/l20-vl-1.2b/evidence/stage-d-data-human-audit-v2.json",
@@ -349,7 +349,7 @@
     },
     "replication_protocol": {
       "path": "/home/user/l20-vl-1.2b/stage_d_replication_protocol.json",
-      "sha256": "dd04741069c4be356156b61dfba9105bccbcdb7efe78030a08a996b546f86d5e"
+      "sha256": "d37fef39b0c241b796df85626800cc14513bfc6d1d34894f0b8ae8af042ac5f1"
     },
     "replication_summary": {
       "path": "/home/user/l20-vl-1.2b/evidence/stage-d-d1-replication-summary-v1.json",

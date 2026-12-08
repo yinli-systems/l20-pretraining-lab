@@ -86,8 +86,8 @@ autoregressive decoding, concurrency, and serving overhead.
 ## Integrity anchors
 
 - Data manifest: `6f21e01d31d8fc3035ca22219d0484a8fb029a30b2cddec34ab726585e5dfede`
-- Matched-matrix protocol: `6c619268257ce6a018abbeafae66573978cfad452ba0c8c8fd1da514726ac70c`
-- Test-unseal protocol: `43c01d0e4d037bca9d1d9b4862940a98d5f1b95a51468f69e0f02619d65d7587`
+- Matched-matrix protocol: `747de04a87e133fd537b449e626c3cd957143120a3115e32264d9fe9ac847353`
+- Test-unseal protocol: `7ee329b04bc8590d1fd87c91523bb54a8d1badf40c1cc1e80a902e7100ca8094`
 - Teacher cache: `9f59cf8869b68adee8c7c87393d948c4f6bea21b2f6cd8d3ae9ce2a1cccf2ae3`
 - full_196 test receipt: `0e1f2b3af9e341294f56db9b22c9624028db0240e2421b6a42282849176121ad`
 - answer_49 test receipt: `69ef503bead1792981350d82b4244ab791462797c12f9f220237c66dbfd3c47a`

@@ -4238,7 +4238,7 @@
     "run_efficiency_evaluation.py": "4ef71cc7a41524c33cfc796ca0d17543e195ac35abe9faa37fa2c09ad159729e",
     "strict_efficiency_hf.py": "734d6abf7a946ad1558743fd05fd30a7139f22aa0c006a5a39c43aacc85c1d03",
     "analyze_comparison.py": "8a85590a0b4124f9d12ca13755c3ced48df41ab8d820f6abc2ca69d0857ae306",
-    "evaluate_comparison.py": "6893ade3e5e623443f84906870bfc60a68ab7709396e66c24898e0d899c58ea9",
+    "evaluate_comparison.py": "01c69f2ac79264e9b5d91dee23ee9f2f23b59f4a07ccbf9547699be55264c515",
     "summarize_efficiency_frontier.py": "44cc6e8337be4647d9eaa02bb1881ff4b6353ab8285526644860e5d4eb1214b7"
   },
   "adapter_file_sha256": {
@@ -22392,10 +22392,10 @@
   },
   "provenance_sha256": {
     "inventory": "2c894499e6af91576e53c4b333db80e41fe6f658e36ec6e0852913e628aa8bd6",
-    "adapter_environment": "8270064cc8dfc2aba990b2934769cebc15fa3c439bbcad082d6ed33d71c5fd85",
+    "adapter_environment": "97844cdab04b848c38bc0bcc3ea54ebdde8622660397180c2513f6c39b5e4a98",
     "upstream_scan": "a20c0e3f337a271d6efcc7882169ff0dd047a50afab25fd8ee457d72fc4b8cb8",
-    "prior_comparison_summary": "805f50249809e935c473227cc2d620221a4da646e6e5bba4ff3927c362054fcf",
-    "prior_comparison_receipt": "7a6762791e411cc857303a3ce39374cd2e3c74944c6d134d07a01215b768f41a",
+    "prior_comparison_summary": "bba98b2ccc77b28b99369e1b20085d3c09f25d3ffdb1e7c6a2145cef3d578bf3",
+    "prior_comparison_receipt": "66f7b9edc0e30eb38aba90c8de02b58c0b5522f30d591e3068c8ccdbfd6b416e",
     "plan_builder": "1aa81c1d15ca51ae2448e678e18e13b9b4ace8fde040641b4a33c74f6321a450"
   },
   "blocked": [

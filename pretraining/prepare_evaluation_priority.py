@@ -27,7 +27,7 @@ def main():
         assert not gpu, gpu
         receipt=json.loads((OUT/'receipt.json').read_text())
         assert receipt['jobs']=={} and receipt['status']=='failed'
-        assert receipt['plan_sha256']=='cb12b567149ef30aa23bde14a05c56e201d6e8bd4461f7c7a8a73fe3d1c3eb78'
+        assert receipt['plan_sha256']=='51c317554391d526f940981016a4c99b0c96eddb3dbcc5cba8611efcafe473b3'
         assert not (Path('/proc')/str(receipt['pid'])).exists()
         old_runner=OUT/'run_efficiency_evaluation-plan-v2.py'
         assert not old_runner.exists()

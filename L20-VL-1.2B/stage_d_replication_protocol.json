@@ -137,9 +137,9 @@
     "/home/user/l20-vl-1.2b/evidence/stage-d-lr-screen-audit-v1.json": "997aa30b18f60192a4a642dacde00306973e68bd253cb5257ed90949b2a2ef9d",
     "/home/user/l20-vl-1.2b/evidence/stage-d-lr-screen-summary-v1.json": "a69087907e9649c264dc7f2e4f7618a4f369f98455e39e2478402f24664017c8",
     "/home/user/l20-vl-1.2b/evidence/stage-d-training-smoke-v2.json": "b1356dfb7149ee5db7d77eded04a40f92654b3c53d7138e4038cbd27348f6352",
-    "/home/user/l20-vl-1.2b/stage_d_data_admission_v2.json": "dd33bd6fdd472b7b32cc56f9a70cb072c1158b03a7cfec6c2bdf645195b12d1c",
-    "/home/user/l20-vl-1.2b/stage_d_data_protocol_v2.json": "0e776b0ac5cf466a3ffdc98768c41a843fffd1ffd9188d0fac53bea8b416a4fe",
-    "/home/user/l20-vl-1.2b/stage_d_lr_screen_protocol.json": "2fec2dfc6dc6c98bc6f805a6ef62649061ea22a383594a4acf08b2cc5d2a93dd"
+    "/home/user/l20-vl-1.2b/stage_d_data_admission_v2.json": "f09b3266cb4050a4ba75f80799c5deddb3fd0d82608df025568ead84507c1418",
+    "/home/user/l20-vl-1.2b/stage_d_data_protocol_v2.json": "275eaae7d5c8a29da31d86379cc6372454375e57e232c250272e6ca51fb137c0",
+    "/home/user/l20-vl-1.2b/stage_d_lr_screen_protocol.json": "f0466479f2b46661a447a57922a4ab645e47e511e4f316946474cf272a95933f"
   },
   "schema_version": "2026-09-13-v1",
   "seed_boundary": "Each paired seed changes deterministic data order and stochastic adaptation. A_spatial_49 also initializes its new compressor from that seed; F_matched_196 has no new compressor. This is adaptation-seed evidence, not parent-pretraining-seed evidence.",

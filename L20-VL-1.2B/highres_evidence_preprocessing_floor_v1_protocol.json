@@ -9,11 +9,11 @@
   "prerequisites": {
     "generation_receipt": {
       "path": "/home/user/l20-vl-1.2b/evidence/highres-evidence-search-pilot-v1-generation.json",
-      "sha256": "38018a5c16ae0c5a0f30f9d4ce2680d753bd29c26e6eec6bf5dae451e2d6d0f3"
+      "sha256": "f428536e9fdbd82311be8e2915fdba64c64ec298beef995727a97b4f4d0299fa"
     },
     "primary_visual_audit": {
       "path": "/home/user/l20-vl-1.2b/evidence/highres-evidence-search-pilot-v1-primary-visual-audit.json",
-      "sha256": "c247d81024367f7e872d36d99e5950079aca2b54bd5021521aabe05d63d82845"
+      "sha256": "7a98153494eb3ca507cb76f86597710f5b04c5753b9d7879a1a7d3969e666556"
     },
     "manifest": {
       "path": "/home/user/l20-vl-1.2b/data/highres-evidence-search-pilot-v1/manifest.jsonl",

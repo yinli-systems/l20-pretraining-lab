@@ -175,7 +175,7 @@
   },
   "protocol": {
     "path": "highres_evidence_crop_bridge_confirmation_v1_protocol.json",
-    "sha256": "062467ff81e552cdbdbd1e35b3453573f54956f3ebc64a002dab93d7ef4200e4"
+    "sha256": "589b5e4d518b6045205139ff6492310b6fec7763e182657ff09721a1e8915385"
   },
   "rows": {
     "all_sealed_test": 96,

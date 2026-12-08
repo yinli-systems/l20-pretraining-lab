@@ -3,7 +3,7 @@
   "presentation_date": "2026-09-28",
   "study_frozen_date": "2026-09-12",
   "source": "pretraining/reports/metrics/efficiency-all-results-final-20260912.json",
-  "source_sha256": "b08cabcf5b216e6c31d7c760debe210722bd4cf0c7a9c8f3dc5792093a406c4e",
+  "source_sha256": "5369ce26b30867ef3bce1f5564be34875bb5bf162112d8a284908cb2a155f14f",
   "ours": {
     "parameters": 1100048384,
     "training_tokens": 19999703040,

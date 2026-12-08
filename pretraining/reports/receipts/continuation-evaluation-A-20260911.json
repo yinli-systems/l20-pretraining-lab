@@ -12,7 +12,7 @@
   },
   "input_result_sha256": {
     "/home/user/pretrain/evaluations/comparison-20260911/ours_boolq.json": "683f549e320a3ab3f42a2e218b5ea9732641f26ca281048ce81e7a68ce0b7c4c",
-    "/home/user/pretrain/evaluations/comparison-20260911/receipt.json": "7a6762791e411cc857303a3ce39374cd2e3c74944c6d134d07a01215b768f41a",
+    "/home/user/pretrain/evaluations/comparison-20260911/receipt.json": "66f7b9edc0e30eb38aba90c8de02b58c0b5522f30d591e3068c8ccdbfd6b416e",
     "/home/user/pretrain/evaluations/comparison-20260911/tinyllama_3t_core.json": "9f2de33852162ca156715deeed0dccc7efee2962f3460173e6447f352e9455ea",
     "/home/user/pretrain/evaluations/comparison-20260911/tinyllama_3t_gsm8k_5shot.json": "3716e3c4525e2dd263a26c99c7e520bc658de82add1934175fe45086370603a7",
     "/home/user/pretrain/evaluations/comparison-20260911/tinyllama_3t_mmlu_5shot.json": "7a50424ff18da48778503bf8994d56c0071811750bffcfee1d4b748ef072cf14",

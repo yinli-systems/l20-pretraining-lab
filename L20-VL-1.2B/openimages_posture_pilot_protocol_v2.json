@@ -3,7 +3,7 @@
   "status": "authorized_posture_data_pilot_only",
   "base_protocol": {
     "path": "/home/user/l20-vl-1.2b/openimages_posture_pilot_protocol_v1.json",
-    "sha256": "a343974d2af0709ce751d51f28dcb408b266d2de3df30190378b3583b0a921b6"
+    "sha256": "c7eba0877cf1aadca83014df0cd5e3c1a31d8214f4953e26a7110afc0b317fc4"
   },
   "engineering_fix": "Add the deterministic selection_sha256 field required by the already-tested exact/near-duplicate routine. Data sources, filters, sample selection formula, counts, limits, and outputs are unchanged.",
   "attempt_001_negative_evidence": {

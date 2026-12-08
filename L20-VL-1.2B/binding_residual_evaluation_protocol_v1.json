@@ -6,7 +6,7 @@
   "test_split_use_authorized": false,
   "training_protocol": {
     "path": "/home/user/l20-vl-1.2b/binding_residual_development_protocol_v1.json",
-    "sha256": "2d72c1d554e9807a4558d064a2d4b520dfa64090783e5536bdf08a05cb8b61e8"
+    "sha256": "3d85556eb83dd535766fee9252d28eff65b0fa73478676d91ed52bb7f53db52d"
   },
   "parents": {
     "language": "/home/user/pretrain/publish/L20-1B-20B-Base",

@@ -7,7 +7,7 @@
   "formal_evaluation": false,
   "training_protocol": {
     "path": "/home/user/l20-vl-1.2b/query_ce_gpu_time_matched_protocol_v1.json",
-    "sha256": "190bd371decce00db1b963941a59ff1465a07d7eca3a3fe882cfddd5563d2499"
+    "sha256": "b53a19455435c9e94210a9a8574ec947599b735560259d434aa2a5cce5dd6931"
   },
   "run": "/home/user/l20-vl-1.2b/runs/binding-query-ce-49-time-matched-seed20260930-v1",
   "parents": {

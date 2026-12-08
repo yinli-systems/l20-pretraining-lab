@@ -78,7 +78,7 @@
   },
   "peak_allocated_gib": 2.447993278503418,
   "point_pointer_ce": 0.050125062465667725,
-  "protocol_sha256": "3672f0ccd1231748f808b11cfc75994cb77de917469d500897d3a5486aef96fc",
+  "protocol_sha256": "af225ac60ffd651ee8eb7f21980a53be6e3f5c99c62a667689907803f3140999",
   "runner_sha256": "f1eca2f8536d6bd593dbb0fb8243791fb63df582eb062739e5fca911e673f303",
   "schema_version": "2026-09-14-v1",
   "sealed_test_rows_accessed": 0,

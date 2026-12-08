@@ -5,7 +5,7 @@
   "authorized_at": "2026-09-13",
   "matrix_protocol": {
     "path": "/home/user/l20-vl-1.2b/stage_c_matched_matrix_protocol.json",
-    "sha256": "6c619268257ce6a018abbeafae66573978cfad452ba0c8c8fd1da514726ac70c"
+    "sha256": "747de04a87e133fd537b449e626c3cd957143120a3115e32264d9fe9ac847353"
   },
   "selection_split": "development",
   "test_split": "test",

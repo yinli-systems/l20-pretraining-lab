@@ -10,7 +10,7 @@
   "prerequisites": {
     "metadata_acquisition_receipt": {
       "path": "/home/user/l20-vl-1.2b/evidence/pixmo-points-eval-metadata-acquisition-v1.json",
-      "sha256": "275856d6de9f0f51c74c5dfca97d8e48ac9e6a55d988654e992945c5576dd7a2"
+      "sha256": "3395047dccabe71143a52efde3a37d2c8b800311ebce5778cfd5ed487e4a267c"
     },
     "evaluation_parquet": {
       "path": "/home/user/l20-vl-1.2b/data/pixmo-points-eval-v1/sources/test-00000-of-00001.parquet",

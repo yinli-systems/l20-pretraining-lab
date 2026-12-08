@@ -41,7 +41,7 @@
   "probe_sha256": "b0788b6d7217bdae93c7d1cf2b6d209e1177113194d6765d69b5afa848f084bb",
   "protocol": {
     "path": "highres_evidence_preprocessing_floor_v1_protocol.json",
-    "sha256": "9c9d00af5731be936bab610796b1d917907b760f488d46c0df3d1ce62a3121b4"
+    "sha256": "6a22b8595f6f64129dd62530141cf5f63f5630353ba782f36cd73fcb4bdc4c97"
   },
   "rows_profiled": 272,
   "schema_version": "2026-09-14-v1",

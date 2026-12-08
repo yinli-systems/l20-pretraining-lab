@@ -4,7 +4,7 @@
   "authorized_by_user": true,
   "authorized_at": "2026-09-13",
   "purpose": "freeze independent Stage-D development, IID confirmation, and attribution-clean binding/OOD families before D1 model selection",
-  "supersedes_protocol_sha256": "33bb25b4fede9e3c4fe0f2b2b4c52ba0b7c1576b94199a3b970490dec2d81d3d",
+  "supersedes_protocol_sha256": "f750a20ea121a9ccdbd24b5c7057ad04a6d0961216d008b27c26bc1a37cb451d",
   "supersession_reason": "v1 human audit found combined binding/geometry interventions and sampled clipping/overlap; v2 separates factors and forbids those rendering confounds",
   "old_stage_c_test_role": "regression_only_not_for_stage_d_tuning_or_selection",
   "partitions": {

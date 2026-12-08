@@ -5,7 +5,7 @@
   "auditor": "primary_agent_exhaustive_sheet_review",
   "generation_receipt": {
     "path": "/home/user/l20-vl-1.2b/evidence/highres-evidence-router-scale-v2-generation.json",
-    "sha256": "59c630acbdaa4252e255e82035d7bc8d559391299eb40b904342adb07aa11da5"
+    "sha256": "ef2af820040370a5035339e0d955acb1a1ff210b9583a4393804c6d35702963a"
   },
   "sheets": [
     {

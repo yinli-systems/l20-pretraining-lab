@@ -101,7 +101,7 @@
     "probe_test_sha256": "157e9ecb03d4bd71fd97978705a405cd1d07c2bfbc14ad3229f0a14fb6221572",
     "modeling_sha256": "20775f6219b337c6cae3c3e1078dd6d7c0902f53143271d54618ee864b2ea269",
     "counterfactual_losses_sha256": "566c43764013a8bb98a6343b18b260924c2396b1ae1e6424cf2fd77aedcbac39",
-    "stage_a_utility_sha256": "e5263492be372008e50f4fde4420699d731cdb80f79fdad868027eb281e2f52d"
+    "stage_a_utility_sha256": "78046f05e4d8442a446b925cd46216e2b73f0605ad512d41b85ea3e52997353d"
   },
   "claim_boundary": "This is an oracle-location, synthetic, one-probe-seed development diagnostic. It tests linear availability of target color, not language-conditioned object binding, causal sufficiency, natural-image transfer, novelty, or a general VLM improvement. selection_dev is reused and final test remains absent."
 }

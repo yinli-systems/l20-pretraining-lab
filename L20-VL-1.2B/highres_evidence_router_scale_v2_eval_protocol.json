@@ -8,15 +8,15 @@
   "prerequisites": {
     "generation_receipt": {
       "path": "/home/user/l20-vl-1.2b/evidence/highres-evidence-search-pilot-v1-generation.json",
-      "sha256": "38018a5c16ae0c5a0f30f9d4ce2680d753bd29c26e6eec6bf5dae451e2d6d0f3"
+      "sha256": "f428536e9fdbd82311be8e2915fdba64c64ec298beef995727a97b4f4d0299fa"
     },
     "crop_bridge_confirmation": {
       "path": "/home/user/l20-vl-1.2b/evidence/highres-evidence-crop-bridge-sealed-confirmation-v1.json",
-      "sha256": "13536a0f56cf54b8232cedad65126d69c8247484bdd05e2b2503c020c43a86ac"
+      "sha256": "08998b3bfa7751788883ef42a8ca66a1071017c3091707ce7e89b719a76f57ff"
     },
     "router_training_protocol": {
       "path": "/home/user/l20-vl-1.2b/highres_evidence_router_scale_v2_train_protocol.json",
-      "sha256": "ade893a95bb94cfd8320ef4dd4e30c8564f890df1edddbd2a39091762903f353"
+      "sha256": "609f717df219f8ca444b42b6566a5a6e915d44c060895ec141814b045c1761b1"
     },
     "router_training_run": {
       "path": "/home/user/l20-vl-1.2b/runs/highres-evidence-router-scale-v2/run.json",

@@ -41,11 +41,11 @@ itself an end-to-end speedup measurement.
 
 ## Integrity anchors
 
-- LR protocol: `2fec2dfc6dc6c98bc6f805a6ef62649061ea22a383594a4acf08b2cc5d2a93dd`
+- LR protocol: `f0466479f2b46661a447a57922a4ab645e47e511e4f316946474cf272a95933f`
 - Training smoke: `b1356dfb7149ee5db7d77eded04a40f92654b3c53d7138e4038cbd27348f6352`
 - LR summary: `a69087907e9649c264dc7f2e4f7618a4f369f98455e39e2478402f24664017c8`
 - Independent LR audit: `997aa30b18f60192a4a642dacde00306973e68bd253cb5257ed90949b2a2ef9d`
-- Frozen D1 protocol: `dd04741069c4be356156b61dfba9105bccbcdb7efe78030a08a996b546f86d5e`
+- Frozen D1 protocol: `d37fef39b0c241b796df85626800cc14513bfc6d1d34894f0b8ae8af042ac5f1`
 
 ## Claim boundary
 

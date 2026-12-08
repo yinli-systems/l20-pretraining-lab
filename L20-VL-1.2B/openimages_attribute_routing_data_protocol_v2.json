@@ -3,7 +3,7 @@
   "status": "authorized_real_image_attribute_data_build_only",
   "supersedes": {
     "protocol": "openimages_attribute_routing_data_protocol_v1.json",
-    "protocol_sha256": "406bcf3157a4cd9390685d46532cf8753b7f066a57139e727edd781b6da9afc0",
+    "protocol_sha256": "ba6cfdd048b191049d83c831b7fa4ea1f54749f88a181c832ff0d4061a3af50c",
     "negative_receipt": "/home/user/l20-vl-1.2b/evidence/openimages-attribute-routing-build-v1-negative.json",
     "reason": "The v1 minimum pair counts exceeded the mechanically valid yield. V2 changes only corpus-yield gates, records the v1 failure, and remains a large-effect pilot rather than a small-effect confirmation study."
   },

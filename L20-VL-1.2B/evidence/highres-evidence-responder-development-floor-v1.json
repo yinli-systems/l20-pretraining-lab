@@ -130,7 +130,7 @@
   },
   "protocol": {
     "path": "highres_evidence_responder_floor_v1_protocol.json",
-    "sha256": "2d6ac1dc5bfb633e169245ff6bf657daaed1a38334bb41cda297a39da72fbf56"
+    "sha256": "af42464932b975dbab644cc099d18fe01b698af0828279f4531931cf2ddfa532"
   },
   "rows": {
     "all_development": 96,

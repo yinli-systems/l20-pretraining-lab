@@ -9,7 +9,7 @@
     "trainable_parameters": 376706
   },
   "training": {
-    "protocol_sha256": "dab2b6c36627562defefc2b59d87ab0168e590c5e252534cc076e1a4b63ec130",
+    "protocol_sha256": "85acfc419f841ebf519ce6e06d1da18803326e40a7c968f8d7fd3b9e557ecd6a",
     "trainer_sha256": "0986d0d9fd7c2c89752ae079b112f1399a1a20e8cd5a33e85553f66eb5719333",
     "remote_run_receipt_sha256": "137cc6af2634c377c9cb8c625752b896a0ab14a13170061142b960374ba6b57e",
     "optimizer_steps": 960,
@@ -24,7 +24,7 @@
     "throughput_boundary": "Optimizer-only throughput over cached frozen features and text embeddings; excludes image decoding, SigLIP2 feature caching, frozen 1.1B loading, and end-to-end inference."
   },
   "development_evaluation": {
-    "protocol_sha256": "2e45ccd7fb0c0b5d858ee94f6915fba6d805a1220e2da9c864a59d7458e1d477",
+    "protocol_sha256": "e6bd085a438e0993f9fb2e874f52fc4436e579ff562adf168dd853baed8eb4c7",
     "remote_receipt_sha256": "c25a60c52c1acae5d000029a1ad3b67a0313d0fe5041445eaa4776a1500c80d9",
     "remote_predictions_sha256": "d65f2d666409015a9f52987b437095e378286c8e1df0869f8309e9ebbc6047b0",
     "natural_rows": 384,
@@ -141,7 +141,7 @@
     "rejected": 16,
     "decision": "reject_openimages_unmarked_grounding_pilot_v1",
     "training_authorized": false,
-    "audit_sha256": "9353f5501b097206626d67de69533f9083e38170d04a2ca92b61e5be8b6a3a69"
+    "audit_sha256": "4f46ce5bf79f555f9a06c78ea0100a9891e5df2f473f480c8b936e6bd6155c76"
   },
   "claim_boundary": "The synthetic active-crop mechanism is independently confirmed. The Open Images result is development-only and formally failed its frozen center-localization gate. It does not establish unmarked natural grounding, answer quality, OCR, general VQA, independent natural confirmation, deployment readiness, novelty, or superiority over another VLM."
 }

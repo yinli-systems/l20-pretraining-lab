@@ -71,7 +71,7 @@
   },
   "parent_bridge_sha256": "d4b04aa98e5430a1fe5a11918da87a67007d283116b4e843c1d640fc7c31f6ce",
   "peak_allocated_gib": 6.351222515106201,
-  "protocol_sha256": "8f9635ec1ea6f2ca7394e2f16dd5bc562afe42e7a59d1a4b0f02f67f2a68c0da",
+  "protocol_sha256": "13a9d5c34fbe80ae2bb5db03712848f09dab30f5538d54ad3a0897bf26f39b51",
   "runner_sha256": "63e7f909d5e75b706bcd160eb87a92413e6a9da5981b8a28b9d310c06cb5a2f9",
   "schema_version": "2026-09-14-v1",
   "sealed_test_rows_accessed": 0,

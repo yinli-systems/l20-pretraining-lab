@@ -147,7 +147,7 @@
     "evaluator_test_sha256": "81507162d7879a4a3bda7701c7eefd9e0e58ba72dd5724415b91dc11e80d577d",
     "launcher_sha256": "ef59535a708d3d04b612182f9d2467aae6a01da393f093e057258467a1047161",
     "modeling_sha256": "7ee504253640c9c7ce7e121b212a31d16d9e57ef9e05f55ebcbd67573febeac9",
-    "prompt_encoder_sha256": "e5263492be372008e50f4fde4420699d731cdb80f79fdad868027eb281e2f52d"
+    "prompt_encoder_sha256": "78046f05e4d8442a446b925cd46216e2b73f0605ad512d41b85ea3e52997353d"
   },
   "claim_boundary": "A single one-shot zero-shot NaturalBench comparison can support or refute transfer to this benchmark only. It cannot establish global VLM superiority, broad natural-image generalization, pretraining quality, or global novelty; the CAVR adaptation and synthetic development remain one-seed."
 }

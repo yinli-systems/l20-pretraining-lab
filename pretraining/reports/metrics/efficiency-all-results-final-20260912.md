@@ -60,10 +60,10 @@ approximate training-compute proxy and excludes data, teacher, and search costs.
 
 ## Evidence and boundaries
 
-- Plan SHA-256: `a06e5c3476a05a0c8853b0f2f7720a75afcdebe1740854b428b9cd33745aea75`
-- Final verification SHA-256: `e2bf406f1ff43b20dfdc2fa09f74ca9618e43008ef3bb31b75f523728cd79fc3`
-- Queue receipt SHA-256: `c16f8d1677cdea613314fecca73548e17c8f8f564feda9db8c1a52b7f57b170d`
-- Frontier summary SHA-256: `28780af3e608c328a65b7a1bc3c23cf055adc46ff015576f3ef978d48f6146ca`
+- Plan SHA-256: `23e337a392729198d157fb930c34874c0100d7d9dc08aa0026d0b9da4f16e97b`
+- Final verification SHA-256: `b1b8e699023f415f326b44f8bff7d8bd09a7f30fc0d5cd3dfa836e11e280e0f8`
+- Queue receipt SHA-256: `6825184bf2006a9cfd57c74ffb9f1554c97e5d7d7694c116689785ca12e2963d`
+- Frontier summary SHA-256: `3105801f0a3a6320661d07e61b6096c50b386cd9f8f77dd4a87d3ea64c511e9e`
 - The companion JSON contains all 252 task-level comparisons, sample win/loss/tie counts, task fingerprints, and result hashes.
 - The 36 raw per-example files remain on the remote host and are bound by SHA-256 in the final verification receipt.
 - These intervals cover benchmark-item sampling uncertainty, not training-seed variance, and are not adjusted for multiple comparisons.

@@ -87,7 +87,7 @@
     "visual_evaluator_sha256": "47956e076a4c36d61dc373643fae21ff4fdfd47ac285e3aca93eabde2a07b469",
     "modeling_sha256": "20775f6219b337c6cae3c3e1078dd6d7c0902f53143271d54618ee864b2ea269",
     "scoring_contract_sha256": "e8ba77148217fe08f31c029d839d4b6d7321e8d5b4310f1180c442841328f2f6",
-    "stage_a_utility_sha256": "e5263492be372008e50f4fde4420699d731cdb80f79fdad868027eb281e2f52d"
+    "stage_a_utility_sha256": "78046f05e4d8442a446b925cd46216e2b73f0605ad512d41b85ea3e52997353d"
   },
   "claim_boundary": "This is a privileged symbolic-input, one-prompt-format development diagnostic. It is not a multimodal score, training result, natural-image result, or final-test confirmation."
 }

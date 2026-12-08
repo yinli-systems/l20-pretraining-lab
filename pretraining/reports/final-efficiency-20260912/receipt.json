@@ -1,5 +1,5 @@
 {
-  "plan_sha256": "a06e5c3476a05a0c8853b0f2f7720a75afcdebe1740854b428b9cd33745aea75",
+  "plan_sha256": "23e337a392729198d157fb930c34874c0100d7d9dc08aa0026d0b9da4f16e97b",
   "created_unix": 1789168425.9778812,
   "jobs": {
     "pythia_1b": {
@@ -1403,7 +1403,7 @@
         "started_unix": 1789175662.814611,
         "error": "Download failed for dd_dclm_baseline_10000/model-00001-of-00002.safetensors: ConnectionError; partial retained",
         "failed_unix": 1789176209.5423715,
-        "archived_receipt_sha256": "cb58be5ce71f52c3a778d9b854550b8eab15d958a02d72369a2afaca77e6b44c",
+        "archived_receipt_sha256": "d1ea5d4bad0f90d583c26cf33baa9cfa9598b684d543a89623108d60149cadcd",
         "recovery_receipt": "/home/user/pretrain/evaluations/efficiency-20260912-v1/failures/dd_dclm_baseline_10000-cb58be5ce71f-recovery.json"
       }
     },

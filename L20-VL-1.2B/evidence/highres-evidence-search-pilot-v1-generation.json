@@ -77,7 +77,7 @@
   "model_under_test_accessed": false,
   "protocol": {
     "path": "highres_evidence_search_pilot_v1_protocol.json",
-    "sha256": "4f3397c5e52196ba59a0241de405cf55bfe257fd6c8f8621fcdd32a1300a26ce"
+    "sha256": "999a2333735bdec97d70abfce2b44bf982e17299b5a3d17175ed0ef7f16f1b04"
   },
   "rows": 640,
   "schema_version": "2026-09-14-v1",

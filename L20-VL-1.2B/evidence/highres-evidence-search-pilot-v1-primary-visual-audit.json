@@ -6,11 +6,11 @@
   "independent_human_review": false,
   "protocol": {
     "path": "highres_evidence_search_pilot_v1_protocol.json",
-    "sha256": "4f3397c5e52196ba59a0241de405cf55bfe257fd6c8f8621fcdd32a1300a26ce"
+    "sha256": "999a2333735bdec97d70abfce2b44bf982e17299b5a3d17175ed0ef7f16f1b04"
   },
   "generation_receipt": {
     "path": "evidence/highres-evidence-search-pilot-v1-generation.json",
-    "sha256": "38018a5c16ae0c5a0f30f9d4ce2680d753bd29c26e6eec6bf5dae451e2d6d0f3"
+    "sha256": "f428536e9fdbd82311be8e2915fdba64c64ec298beef995727a97b4f4d0299fa"
   },
   "sheets": [
     {

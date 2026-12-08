@@ -9,7 +9,7 @@ continuation A/B checkpoints are not substituted for it.
 
 The active plan is
 [`efficiency-evaluation-plan-20260912-v3.json`](../receipts/efficiency-evaluation-plan-20260912-v3.json),
-SHA-256 `a52debd19314c47f5517b1075ef30c5b586da4e65525a9cef4920a958d4f5a3c`.
+SHA-256 `94c9e004a3356b414d1cf3b4655041254d6eea49b03ac0827ecddbbdb600f883`.
 It declares **36 new checkpoint evaluations** and reuses two verified reference
 points: our original 20B model and the already evaluated TinyLlama 3T model.
 

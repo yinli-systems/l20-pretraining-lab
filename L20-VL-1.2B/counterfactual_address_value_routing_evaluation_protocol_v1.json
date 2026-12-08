@@ -7,19 +7,19 @@
   "formal_evaluation": false,
   "training_protocol": {
     "path": "/home/user/l20-vl-1.2b/counterfactual_address_value_routing_protocol_v1.json",
-    "sha256": "738c57db04545f3c295c5b9a1a7fa01a0ab3ec2755bcc8f4b15357e05ea033c4"
+    "sha256": "3cc25b745dac41acca7fe7857f632d33847343243fe77c1beec5a90ca99dcbcc"
   },
   "execution_order": ["query_ce", "cavr"],
   "arms": {
     "query_ce": {
       "run": "/home/user/l20-vl-1.2b/runs/binding-query-ce-49-seed20260930-v1",
       "evaluation_protocol": "/home/user/l20-vl-1.2b/binding_query_ce_evaluation_protocol_v1.json",
-      "evaluation_protocol_sha256": "f377287f30554ee65776926c903069615a1ac48cab4716ea63c5714a0bd17191"
+      "evaluation_protocol_sha256": "29c2f13c5b5876899e67eb5c169bc73aa7127d9f45f5980822e1afc4597f2601"
     },
     "cavr": {
       "run": "/home/user/l20-vl-1.2b/runs/binding-cavr-49-seed20260930-v1",
       "evaluation_protocol": "/home/user/l20-vl-1.2b/binding_cavr_evaluation_protocol_v1.json",
-      "evaluation_protocol_sha256": "5a13ac4e70b86fec10df41a87b199606ad55a1a8309fe9c4ca9b9a1fcdd19f20"
+      "evaluation_protocol_sha256": "5296df376fca1dfebbfb1a695336b21cab24d01318fcdb74d63745c8d3514424"
     }
   },
   "data": {

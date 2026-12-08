@@ -4,7 +4,7 @@
   "auditor": "primary_agent_exhaustive_fixed_sheet_review",
   "generation_receipt": {
     "path": "/home/user/l20-vl-1.2b/evidence/openimages-evidence-router-pilot-v1-generation.json",
-    "sha256": "2537db4402de8f8bee1717c95a9f4d3772561481212bea5472a9d65fef71d46c"
+    "sha256": "c83a839c62ba7a5b317c80a15c07b18c0f39656a25c544c1916ae92e56e97f03"
   },
   "manifest": {
     "path": "/home/user/l20-vl-1.2b/data/openimages-evidence-router-pilot-v1/manifest.jsonl",

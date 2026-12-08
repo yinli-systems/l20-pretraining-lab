@@ -23,7 +23,7 @@
     },
     "synthetic_router_confirmation": {
       "path": "/home/user/l20-vl-1.2b/evidence/highres-evidence-router-scale-v2-confirmation.json",
-      "sha256": "719faa4bb98f33683c5fba51395df28ce3b5ab8e48899c9687b9299d9c944d62"
+      "sha256": "253a9e6e77078c6f718937fcdef3644c7ae4f756b82cb225a6efc02d05443799"
     }
   },
   "parents": {

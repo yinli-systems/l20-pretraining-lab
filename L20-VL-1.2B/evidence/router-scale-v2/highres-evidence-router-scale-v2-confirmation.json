@@ -82,7 +82,7 @@
   },
   "protocol": {
     "path": "highres_evidence_router_scale_v2_confirmation_protocol.json",
-    "sha256": "2cd042290466883265d8ab05584e1f1d761b062f67523fd4e4838a36f1a1a751"
+    "sha256": "662fa078e2e86772791ff02ac493140a2655be82a2ece9e8f1904067673d9a56"
   },
   "router_metrics": {
     "acquisition_rate": 0.5,

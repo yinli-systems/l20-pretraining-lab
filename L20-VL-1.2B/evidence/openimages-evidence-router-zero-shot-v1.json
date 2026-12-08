@@ -83,7 +83,7 @@
   "prompt_template": "Which posture is shown by the {class} inside the red box: sitting or standing?",
   "protocol": {
     "path": "openimages_evidence_router_zero_shot_v1_protocol.json",
-    "sha256": "9678a78d104b3174803f98f30c098215feef54539f5703e7566ea98c9f9e3056"
+    "sha256": "7d7c69ef9d0a1be52759626fa75a398686eb0ab0180ffa8bc4885a0b8c1998d0"
   },
   "schema_version": "2026-09-14-v1",
   "status": "complete_openimages_evidence_router_zero_shot_diagnostic",

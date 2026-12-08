@@ -46,7 +46,7 @@
     "maximum_annotation_bytes": 20000000
   },
   "source_code": {
-    "acquirer_sha256": "f72e25a620293c78405dc76fb58d902f9aefffe89bb83ff1690abc132c9a686b",
+    "acquirer_sha256": "d57bf214a0182e39ed7d4082298f5bc391ffc21074dc6832fbc5e13372e23e7a",
     "test_sha256": "438a5462da7b50ede94fb01dd9d6c80747328627384ee80dfe533475997307ed"
   },
   "claim_boundary": "This protocol authorizes an 18.31 MB validation-annotation download and integrity verification only. It does not authorize candidate selection, image download, human audit, pairing, model access, parameter updates, benchmark evaluation, release, or model-quality claims. The Open Images train split used for method development and the test split are not accessed here."

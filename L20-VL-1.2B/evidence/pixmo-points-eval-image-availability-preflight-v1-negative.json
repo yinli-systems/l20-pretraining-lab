@@ -28,7 +28,7 @@
   "next_allowed_step": "Do not score an available-only subset; seek an integrity-verifiable archival source or use a different benchmark.",
   "protocol": {
     "path": "pixmo_points_eval_image_availability_v1_protocol.json",
-    "sha256": "352c19db5257833060f45db373c1bff4baaa8b651d075aa36fd3dea443c86e39"
+    "sha256": "1b5fb567a714dcc36b5e4c3e247e1973e22733f30f58d2ab3f3e5a85be6656e1"
   },
   "results": [
     {

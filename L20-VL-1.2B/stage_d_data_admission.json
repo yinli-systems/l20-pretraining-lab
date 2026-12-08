@@ -1,7 +1,7 @@
 {
   "schema_version": "2026-09-13-v1",
   "purpose": "authorize deterministic Stage-D holdout generation without authorizing training or test inference",
-  "required_protocol_sha256": "33bb25b4fede9e3c4fe0f2b2b4c52ba0b7c1576b94199a3b970490dec2d81d3d",
+  "required_protocol_sha256": "f750a20ea121a9ccdbd24b5c7057ad04a6d0961216d008b27c26bc1a37cb451d",
   "generator_authorized": true,
   "formal_training_authorized": false,
   "test_inference_authorized": false,

@@ -1,7 +1,7 @@
 {
   "schema_version": "2026-09-13-v2",
   "purpose": "authorize deterministic attribution-clean Stage-D v2 holdout generation without authorizing training or test inference",
-  "required_protocol_sha256": "0e776b0ac5cf466a3ffdc98768c41a843fffd1ffd9188d0fac53bea8b416a4fe",
+  "required_protocol_sha256": "275eaae7d5c8a29da31d86379cc6372454375e57e232c250272e6ca51fb137c0",
   "generator_authorized": true,
   "formal_training_authorized": false,
   "test_inference_authorized": false,

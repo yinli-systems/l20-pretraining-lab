@@ -90,13 +90,13 @@ it is not exhaustive proof of semantic correctness.
 - Static audit: `6f58c55ed26a172320dc56b5d9ac570bc6ae3e33ecfe4fe5f65f9cfd7d154014`
 - Initial BF16 scorer audit: `a30c93b54d073be6f30e7882b3893277fa7765660e48e8c37fd594adbcef3530`
 - Passing FP32 scorer audit: `83451584380db70431cc20ffc8bbb781438a374f9ecd444e39715c25ea30cec7`
-- v2 data protocol: `0e776b0ac5cf466a3ffdc98768c41a843fffd1ffd9188d0fac53bea8b416a4fe`
-- v2 data admission: `dd33bd6fdd472b7b32cc56f9a70cb072c1158b03a7cfec6c2bdf645195b12d1c`
+- v2 data protocol: `275eaae7d5c8a29da31d86379cc6372454375e57e232c250272e6ca51fb137c0`
+- v2 data admission: `f09b3266cb4050a4ba75f80799c5deddb3fd0d82608df025568ead84507c1418`
 - v2 generation receipt: `0d3776303b08d28a401f06705cf8cd38f834124ef91db18d366773aee885cfe2`
 - v2 manifest: `efd51701c19379ce77af83272acd732c93cc7e4428ca67c6cb147bea0572c6cb`
 - v2 human audit: `318a04a9ed2858babc22ae1de8360553f8214c4372533b490f30ae02028589ac`
 - Superseded LR-screen v1 protocol: `e583176abb8b04a649b00c7ecbf5ebc6449629687147c48dee0a8059d4cd2b1c`
-- Answer-balanced LR-screen v2 protocol: `2fec2dfc6dc6c98bc6f805a6ef62649061ea22a383594a4acf08b2cc5d2a93dd`
+- Answer-balanced LR-screen v2 protocol: `f0466479f2b46661a447a57922a4ab645e47e511e4f316946474cf272a95933f`
 
 ## Claim boundary
 

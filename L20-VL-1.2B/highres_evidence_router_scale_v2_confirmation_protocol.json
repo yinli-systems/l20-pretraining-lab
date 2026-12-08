@@ -9,19 +9,19 @@
   "prerequisites": {
     "data_generation_protocol": {
       "path": "/home/user/l20-vl-1.2b/highres_evidence_router_scale_v2_data_protocol.json",
-      "sha256": "6b2294ae1456cb00a17ec0ff75e1398ef0567e7bf1b18daf13158d3d2326eeb1"
+      "sha256": "b2d4ead82adb40f01a8f2cf3df5fe9e040c05e2efb57501d01cfc2002a928b6b"
     },
     "generation_receipt": {
       "path": "/home/user/l20-vl-1.2b/evidence/highres-evidence-router-scale-v2-generation.json",
-      "sha256": "59c630acbdaa4252e255e82035d7bc8d559391299eb40b904342adb07aa11da5"
+      "sha256": "ef2af820040370a5035339e0d955acb1a1ff210b9583a4393804c6d35702963a"
     },
     "primary_visual_audit": {
       "path": "/home/user/l20-vl-1.2b/evidence/highres-evidence-router-scale-v2-primary-visual-audit.json",
-      "sha256": "303f34344bb29246837dbe3f8083df0d20a6e1c055c5d8fc81b69bbeb7d73fb7"
+      "sha256": "e0533c9052ef22e533ae24d9fea4035a2c972be6d1384d1ee325ade878c8950c"
     },
     "router_training_protocol": {
       "path": "/home/user/l20-vl-1.2b/highres_evidence_router_scale_v2_train_protocol.json",
-      "sha256": "ade893a95bb94cfd8320ef4dd4e30c8564f890df1edddbd2a39091762903f353"
+      "sha256": "609f717df219f8ca444b42b6566a5a6e915d44c060895ec141814b045c1761b1"
     },
     "router_training_run": {
       "path": "/home/user/l20-vl-1.2b/runs/highres-evidence-router-scale-v2/run.json",
@@ -33,11 +33,11 @@
     },
     "development_protocol": {
       "path": "/home/user/l20-vl-1.2b/highres_evidence_router_scale_v2_eval_protocol.json",
-      "sha256": "87cbaf6933603e73ddda882945cf6c646cda33dc3402fa22bd874f918d7dccc9"
+      "sha256": "1731f557896a44c2d2114ed56d99bdd9e5638971a42d8188fd0a7e13e20ed9d9"
     },
     "development_selection": {
       "path": "/home/user/l20-vl-1.2b/evidence/highres-evidence-router-scale-v2-development-selection.json",
-      "sha256": "9a3661e6e9a08a140816a2254f7f0b8255f64ac1d77d2013771c265296fbb0e7"
+      "sha256": "b80fd509d6271cd39f428f1185a217e99a285dbf0a841bb4c2a1014a78e276b4"
     },
     "manifest": {
       "path": "/home/user/l20-vl-1.2b/data/highres-evidence-router-scale-v2/manifest.jsonl",

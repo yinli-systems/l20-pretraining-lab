@@ -7,7 +7,7 @@
   "test_split_use_authorized": false,
   "training_protocol": {
     "path": "/home/user/l20-vl-1.2b/binding_answer_only_development_protocol_v1.json",
-    "sha256": "c69b62c99b0a1d9f56eb32f2fd34b923fe23ed309c758502b9586523ef8dfef9"
+    "sha256": "eb461f93982fc8d219786967542c342c76659aa006dd2c4d6460652d91d112bf"
   },
   "parents": {
     "language": "/home/user/pretrain/publish/L20-1B-20B-Base",

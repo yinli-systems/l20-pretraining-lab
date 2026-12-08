@@ -9,7 +9,7 @@
   "formal_evaluation": false,
   "training_protocol": {
     "path": "/home/user/l20-vl-1.2b/binding_tuned_plain_ce_protocol_v1.json",
-    "sha256": "41ba0b583d19ecffcb093d7a730daf0f8e5ee06ab1773a9c526cfba58e55107b"
+    "sha256": "8d7d1460f11614dd80575000fff8c2ca3ab454f8355af1c68e1eb87482c80a42"
   },
   "parents": {
     "language": "/home/user/pretrain/publish/L20-1B-20B-Base",

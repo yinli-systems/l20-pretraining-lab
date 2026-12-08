@@ -185,7 +185,7 @@
   "next_allowed_step": "Freeze image acquisition and metric protocols; retain the upstream vision-pretraining contamination caveat.",
   "protocol": {
     "path": "pixmo_points_eval_contamination_audit_v1_protocol.json",
-    "sha256": "d6187a3921d090976aec4bdca216041a4848e964eae8bb993f875b8d79d60a4e"
+    "sha256": "2131f37e56b60e5600c122e71be3525a1805d77622833005053f1f09d3ebb880"
   },
   "schema_version": "2026-09-14-v1",
   "status": "complete_pixmo_points_eval_exact_project_overlap_audit",

@@ -124,8 +124,8 @@
     "/home/user/l20-vl-1.2b/evidence/stage-d-d0-evaluator-audit-fp32-v2/audit.json": "83451584380db70431cc20ffc8bbb781438a374f9ecd444e39715c25ea30cec7",
     "/home/user/l20-vl-1.2b/evidence/stage-d-data-generation-v2.json": "0d3776303b08d28a401f06705cf8cd38f834124ef91db18d366773aee885cfe2",
     "/home/user/l20-vl-1.2b/evidence/stage-d-data-human-audit-v2.json": "318a04a9ed2858babc22ae1de8360553f8214c4372533b490f30ae02028589ac",
-    "/home/user/l20-vl-1.2b/stage_d_data_protocol_v2.json": "0e776b0ac5cf466a3ffdc98768c41a843fffd1ffd9188d0fac53bea8b416a4fe",
-    "/home/user/l20-vl-1.2b/stage_d_data_admission_v2.json": "dd33bd6fdd472b7b32cc56f9a70cb072c1158b03a7cfec6c2bdf645195b12d1c"
+    "/home/user/l20-vl-1.2b/stage_d_data_protocol_v2.json": "275eaae7d5c8a29da31d86379cc6372454375e57e232c250272e6ca51fb137c0",
+    "/home/user/l20-vl-1.2b/stage_d_data_admission_v2.json": "f09b3266cb4050a4ba75f80799c5deddb3fd0d82608df025568ead84507c1418"
   },
   "training_smoke_receipt": "/home/user/l20-vl-1.2b/evidence/stage-d-training-smoke-v2.json",
   "prohibited": [

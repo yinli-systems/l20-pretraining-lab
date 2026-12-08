@@ -98,7 +98,7 @@
   },
   "protocol": {
     "path": "highres_evidence_router_eval_v1_protocol.json",
-    "sha256": "f2596d4736c51a84422a00f45d7a5abab1722883b86f0d1a033b8c1d867529de"
+    "sha256": "106c4deeb1afbf25fa0b83656ba56c4d6152a6c2a415e4b1f97f3f51302285ba"
   },
   "rows": 96,
   "schema_version": "2026-09-14-v1",

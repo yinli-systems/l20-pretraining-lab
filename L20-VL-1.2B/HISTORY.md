@@ -163,7 +163,7 @@ natural-image evidence.
 The audited 150-step LR screen selected `F_matched_196=0.5x` and
 `A_spatial_49=1.0x` from the frozen three-rate grid, using 0.609 total L20
 GPU-hours. The two-arm five-seed D1 protocol is now frozen at SHA-256
-`dd04741069c4be356156b61dfba9105bccbcdb7efe78030a08a996b546f86d5e`.
+`d37fef39b0c241b796df85626800cc14513bfc6d1d34894f0b8ae8af042ac5f1`.
 Its five adaptation seeds are disjoint from the LR-selection seed, and all ten
 checkpoints must be selected and frozen before any new test inference. See
 `evidence/STAGE_D_LR_SCREEN.md` and `stage_d_replication_protocol.json`.

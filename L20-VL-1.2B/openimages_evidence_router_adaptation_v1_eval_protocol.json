@@ -12,15 +12,15 @@
   "prerequisites": {
     "natural_data_protocol": {
       "path": "/home/user/l20-vl-1.2b/openimages_evidence_router_pilot_v1_data_protocol.json",
-      "sha256": "61863bb2cb56a1c2b23f9b53bed10354fa75644e3a777a168325057ee1f405ba"
+      "sha256": "847744fa4fec5ade26b7d6983f9b0ccfd106172f5adc5f32ccf275fefcf3f2f4"
     },
     "natural_generation_receipt": {
       "path": "/home/user/l20-vl-1.2b/evidence/openimages-evidence-router-pilot-v1-generation.json",
-      "sha256": "2537db4402de8f8bee1717c95a9f4d3772561481212bea5472a9d65fef71d46c"
+      "sha256": "c83a839c62ba7a5b317c80a15c07b18c0f39656a25c544c1916ae92e56e97f03"
     },
     "natural_visual_audit": {
       "path": "/home/user/l20-vl-1.2b/evidence/openimages-evidence-router-pilot-v1-primary-visual-audit.json",
-      "sha256": "d242e83b910d95d63ac378019d26a6a2b489914e7c77e2391e2e749ce1506e7f"
+      "sha256": "65f5b11df657f208abf9c02113d8e3fc0c2bed451781422a065e89a841afccb9"
     },
     "natural_manifest": {
       "path": "/home/user/l20-vl-1.2b/data/openimages-evidence-router-pilot-v1/manifest.jsonl",
@@ -28,7 +28,7 @@
     },
     "adaptation_train_protocol": {
       "path": "/home/user/l20-vl-1.2b/openimages_evidence_router_adaptation_v1_train_protocol.json",
-      "sha256": "dab2b6c36627562defefc2b59d87ab0168e590c5e252534cc076e1a4b63ec130"
+      "sha256": "85acfc419f841ebf519ce6e06d1da18803326e40a7c968f8d7fd3b9e557ecd6a"
     },
     "adaptation_train_run": {
       "path": "/home/user/l20-vl-1.2b/runs/openimages-evidence-router-adaptation-v1/run.json",

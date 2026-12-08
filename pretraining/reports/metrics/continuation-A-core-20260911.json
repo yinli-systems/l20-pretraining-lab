@@ -32,16 +32,16 @@
       "ff3c701f2424c7625fdefb9dd470f45ef18b02d6"
     ]
   },
-  "evaluation_receipt_sha256": "5307ef04b85f1b54cfcc5979ef3439bdc19f7a4b59221e45be6df66694805675",
-  "comparison_receipt_sha256": "7a6762791e411cc857303a3ce39374cd2e3c74944c6d134d07a01215b768f41a",
+  "evaluation_receipt_sha256": "a9cae498c0961a98af1854a5c77b692321fc30c4829a751ede4a73219a6e3c5b",
+  "comparison_receipt_sha256": "66f7b9edc0e30eb38aba90c8de02b58c0b5522f30d591e3068c8ccdbfd6b416e",
   "original_result_sha256": {
     "zero_shot_core": "6fa3ecfa69d3bf0bad50fcfe26207379fc65ca3aac9cf8b75d38ad33094045df",
     "mmlu_5shot": "d506a9d5bc74c11b9752b20181c5b87f2ba685b05c3cb8d8eb1700880b98c5f0",
     "gsm8k_5shot": "46fa267b4af7dbab3ef4177343a994126f42f854200f71d72a39f570ef8c11e3"
   },
   "input_file_sha256": {
-    "/home/user/pretrain/continuation/20260911-v1/evaluation-A-v1/receipt.json": "5307ef04b85f1b54cfcc5979ef3439bdc19f7a4b59221e45be6df66694805675",
-    "/home/user/pretrain/evaluations/comparison-20260911/receipt.json": "7a6762791e411cc857303a3ce39374cd2e3c74944c6d134d07a01215b768f41a",
+    "/home/user/pretrain/continuation/20260911-v1/evaluation-A-v1/receipt.json": "a9cae498c0961a98af1854a5c77b692321fc30c4829a751ede4a73219a6e3c5b",
+    "/home/user/pretrain/evaluations/comparison-20260911/receipt.json": "66f7b9edc0e30eb38aba90c8de02b58c0b5522f30d591e3068c8ccdbfd6b416e",
     "/home/user/pretrain/continuation/20260911-v1/evaluation-A-v1/core.json": "2694c4df5e794f9829d14f74413fca1c2f79208aa8965ee2fd971ae9b26f7808",
     "/home/user/pretrain/continuation/20260911-v1/pilot-A/resume.pth": "b0cc29b4969878076f38190b20283260df0699e9b13f5b902102b7f1598338fc",
     "/home/user/pretrain/checkpoints/full/final/lit_model.pth": "7a3ebb609c2d79b1b6370531bed6fd173466d23f4847c1b8c589cc969790a933",
@@ -69,7 +69,7 @@
   "runner_sha256": "885f60e81da1c0d895a0238f5f792e2a6f0db2084fd5015ab59c8383384c4572",
   "analysis_dependencies_sha256": {
     "analyze_comparison.py": "8a85590a0b4124f9d12ca13755c3ced48df41ab8d820f6abc2ca69d0857ae306",
-    "evaluate_comparison.py": "6893ade3e5e623443f84906870bfc60a68ab7709396e66c24898e0d899c58ea9"
+    "evaluate_comparison.py": "01c69f2ac79264e9b5d91dee23ee9f2f23b59f4a07ccbf9547699be55264c515"
   },
   "analysis_environment": {
     "python": "3.12.3",

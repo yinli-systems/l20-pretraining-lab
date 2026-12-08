@@ -65,7 +65,7 @@
   "model_under_test_accessed": false,
   "protocol": {
     "path": "highres_evidence_router_scale_v2_data_protocol.json",
-    "sha256": "6b2294ae1456cb00a17ec0ff75e1398ef0567e7bf1b18daf13158d3d2326eeb1"
+    "sha256": "b2d4ead82adb40f01a8f2cf3df5fe9e040c05e2efb57501d01cfc2002a928b6b"
   },
   "rows": 4608,
   "schema_version": "2026-09-14-v1",

@@ -41,7 +41,7 @@
   },
   "protocol": {
     "path": "pixmo_points_eval_metadata_acquisition_v1_protocol.json",
-    "sha256": "8b391fc49183fd0740e7be613b41c270df209ac361e8b6c0121b99bb8701e2fe"
+    "sha256": "835d973b2d6049d0f699f2a455f1817ba02abe8581656cafa10bda6462d3d3e1"
   },
   "schema_version": "2026-09-14-v1",
   "source": {

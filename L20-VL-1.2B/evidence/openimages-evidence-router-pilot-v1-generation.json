@@ -92,7 +92,7 @@
   "marked_images": 1728,
   "protocol": {
     "path": "openimages_evidence_router_pilot_v1_data_protocol.json",
-    "sha256": "61863bb2cb56a1c2b23f9b53bed10354fa75644e3a777a168325057ee1f405ba"
+    "sha256": "847744fa4fec5ade26b7d6983f9b0ccfd106172f5adc5f32ccf275fefcf3f2f4"
   },
   "schema_version": "2026-09-14-v1",
   "split_counts": {

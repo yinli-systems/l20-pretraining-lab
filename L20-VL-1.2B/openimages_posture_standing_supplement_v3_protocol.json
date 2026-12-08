@@ -7,7 +7,7 @@
   "seed": 20260916,
   "base_protocol": {
     "path": "/home/user/l20-vl-1.2b/openimages_posture_pilot_protocol_v2.json",
-    "sha256": "6ac6782e5a9a991ea1a043c86824fab49ffad1855d06b4de25658cdf7bcd991d"
+    "sha256": "ace0cf315e8f74ede8d5325a788879d695deacff2f00ec182ac7cfcb54d9f192"
   },
   "source_code": {
     "builder_sha256": "5181a36cd2a907fcd4ff2335a8e8468482c41fd0e2679e13be13984b4b7edbda",

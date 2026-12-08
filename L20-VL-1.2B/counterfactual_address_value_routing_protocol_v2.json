@@ -7,7 +7,7 @@
   "formal_training": false,
   "revision_reason": "V1 query-CE failed at the step-46 backward pass after address-attention entropy collapse. V2 bounds routing logits with cosine attention, lowers query-readout LR from 5e-4 to 1e-4, records offending gradient names, and requires a 64-step stability smoke before a full run.",
   "failed_v1_receipt": {
-    "protocol_sha256": "738c57db04545f3c295c5b9a1a7fa01a0ab3ec2755bcc8f4b15357e05ea033c4",
+    "protocol_sha256": "3cc25b745dac41acca7fe7857f632d33847343243fe77c1beec5a90ca99dcbcc",
     "run": "/home/user/l20-vl-1.2b/runs/binding-query-ce-49-seed20260930-v1/run.json",
     "status": "failed",
     "optimizer_step": 45,
